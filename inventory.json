@@ -1,7 +1,7 @@
 {
   "dealership": "Preston Chevrolet Buick Gmc Cadillac Ltd",
-  "generated_at": "2026-11-18T21:50:18",
-  "vehicle_count": 366,
+  "generated_at": "2026-12-10T16:45:24",
+  "vehicle_count": 367,
   "currency": "CAD",
   "note": "Index of vehicles published by AiOptics. Each vehicle links to its full detail page, which carries the complete structured data (odometer, trim, color, stock, etc.).",
   "vehicles": [
@@ -140,12 +140,6 @@
       "price_currency": "CAD"
     },
     {
-      "name": "New2025ChevroletColorado4WD4WD Z71",
-      "vin": "1GCPTDEK8S1239512",
-      "url": "https://willyml1979-dotcom.github.io/preston-chevrolet-buick-gmc-cadillac-ltd-mirror/new/3c0de2e21345.html",
-      "condition": "new"
-    },
-    {
       "name": "New2025ChevroletSilverado 15004WDCustom",
       "vin": "3GCPKBEK7SG369452",
       "url": "https://willyml1979-dotcom.github.io/preston-chevrolet-buick-gmc-cadillac-ltd-mirror/new/81606b567fca.html",
@@ -173,12 +167,6 @@
       "name": "New2025ChevroletTrailblazerFWDLS",
       "vin": "KL79MMSP7SB007433",
       "url": "https://willyml1979-dotcom.github.io/preston-chevrolet-buick-gmc-cadillac-ltd-mirror/new/c0ca08f48133.html",
-      "condition": "new"
-    },
-    {
-      "name": "New2025GMCSierra 15004WDPro",
-      "vin": "1GTPUAEK5SZ251324",
-      "url": "https://willyml1979-dotcom.github.io/preston-chevrolet-buick-gmc-cadillac-ltd-mirror/new/a01b49f72795.html",
       "condition": "new"
     },
     {
@@ -239,12 +227,6 @@
       "name": "New2026BuickEnvisionAWDAvenir",
       "vin": "LRBFZSR49TD100028",
       "url": "https://willyml1979-dotcom.github.io/preston-chevrolet-buick-gmc-cadillac-ltd-mirror/new/88c47d75b5cf.html",
-      "condition": "new"
-    },
-    {
-      "name": "New2026BuickEnvisionAWDPreferred",
-      "vin": "LRBFZMR49TD091293",
-      "url": "https://willyml1979-dotcom.github.io/preston-chevrolet-buick-gmc-cadillac-ltd-mirror/new/40e72dd0744e.html",
       "condition": "new"
     },
     {
@@ -311,12 +293,6 @@
       "name": "New2026ChevroletColorado4WD4WD Trail Boss",
       "vin": "1GCPTEEK1T1292284",
       "url": "https://willyml1979-dotcom.github.io/preston-chevrolet-buick-gmc-cadillac-ltd-mirror/new/b1edf2bd37f9.html",
-      "condition": "new"
-    },
-    {
-      "name": "New2026ChevroletColorado4WD4WD Trail Boss",
-      "vin": "1GCPTEEK4T1263040",
-      "url": "https://willyml1979-dotcom.github.io/preston-chevrolet-buick-gmc-cadillac-ltd-mirror/new/d4ef8b5357d5.html",
       "condition": "new"
     },
     {
@@ -465,12 +441,6 @@
     },
     {
       "name": "New2026ChevroletSilverado 15004WDCustom",
-      "vin": "3GCPKBEK3TG235958",
-      "url": "https://willyml1979-dotcom.github.io/preston-chevrolet-buick-gmc-cadillac-ltd-mirror/new/854a37846a55.html",
-      "condition": "new"
-    },
-    {
-      "name": "New2026ChevroletSilverado 15004WDCustom",
       "vin": "3GCPKBEK4TG488870",
       "url": "https://willyml1979-dotcom.github.io/preston-chevrolet-buick-gmc-cadillac-ltd-mirror/new/b1dbff680ac5.html",
       "condition": "new"
@@ -512,18 +482,6 @@
       "condition": "new"
     },
     {
-      "name": "New2026ChevroletSilverado 15004WDCustom Trail Boss",
-      "vin": "3GCUKCED1TG193543",
-      "url": "https://willyml1979-dotcom.github.io/preston-chevrolet-buick-gmc-cadillac-ltd-mirror/new/ccd5fc853e4b.html",
-      "condition": "new"
-    },
-    {
-      "name": "New2026ChevroletSilverado 15004WDCustom Trail Boss",
-      "vin": "3GCUKCED6TG371012",
-      "url": "https://willyml1979-dotcom.github.io/preston-chevrolet-buick-gmc-cadillac-ltd-mirror/new/1da6fe99f1a4.html",
-      "condition": "new"
-    },
-    {
       "name": "New2026ChevroletSilverado 15004WDLT",
       "vin": "3GCUKDE81TG484097",
       "url": "https://willyml1979-dotcom.github.io/preston-chevrolet-buick-gmc-cadillac-ltd-mirror/new/ff745cab9582.html",
@@ -536,27 +494,27 @@
       "condition": "new"
     },
     {
-      "name": "New2026ChevroletSilverado 15004WDLT",
-      "vin": "3GCUKDED2TG132160",
-      "url": "https://willyml1979-dotcom.github.io/preston-chevrolet-buick-gmc-cadillac-ltd-mirror/new/5e995e178b58.html",
-      "condition": "new"
-    },
-    {
       "name": "New2026ChevroletSilverado 15004WDLT Trail Boss",
       "vin": "3GCUKFED4TG293749",
       "url": "https://willyml1979-dotcom.github.io/preston-chevrolet-buick-gmc-cadillac-ltd-mirror/new/823e1f4b6924.html",
       "condition": "new"
     },
     {
-      "name": "New2026ChevroletSilverado 15004WDLT Trail Boss",
-      "vin": "3GCUKFED9TG333968",
-      "url": "https://willyml1979-dotcom.github.io/preston-chevrolet-buick-gmc-cadillac-ltd-mirror/new/299474483202.html",
+      "name": "New2026ChevroletSilverado 15004WDRST",
+      "vin": "1GCPKEEK5TZ586940",
+      "url": "https://willyml1979-dotcom.github.io/preston-chevrolet-buick-gmc-cadillac-ltd-mirror/new/8178627f1e77.html",
       "condition": "new"
     },
     {
-      "name": "New2026ChevroletSilverado 15004WDLT Trail Boss",
-      "vin": "3GCUKFED9TG395953",
-      "url": "https://willyml1979-dotcom.github.io/preston-chevrolet-buick-gmc-cadillac-ltd-mirror/new/ffc3a673f483.html",
+      "name": "New2026ChevroletSilverado 15004WDRST",
+      "vin": "1GCPKEEK5TZ587697",
+      "url": "https://willyml1979-dotcom.github.io/preston-chevrolet-buick-gmc-cadillac-ltd-mirror/new/2835d383638c.html",
+      "condition": "new"
+    },
+    {
+      "name": "New2026ChevroletSilverado 15004WDRST",
+      "vin": "1GCPKEEK8TZ587533",
+      "url": "https://willyml1979-dotcom.github.io/preston-chevrolet-buick-gmc-cadillac-ltd-mirror/new/7e2e7a4b8a4c.html",
       "condition": "new"
     },
     {
@@ -575,12 +533,6 @@
       "name": "New2026ChevroletSilverado 15004WDRST",
       "vin": "2GCUKEED6T1237315",
       "url": "https://willyml1979-dotcom.github.io/preston-chevrolet-buick-gmc-cadillac-ltd-mirror/new/231dae13e168.html",
-      "condition": "new"
-    },
-    {
-      "name": "New2026ChevroletSilverado 15004WDRST",
-      "vin": "2GCUKEED8T1225019",
-      "url": "https://willyml1979-dotcom.github.io/preston-chevrolet-buick-gmc-cadillac-ltd-mirror/new/1f461579e29d.html",
       "condition": "new"
     },
     {
@@ -614,39 +566,9 @@
       "condition": "new"
     },
     {
-      "name": "New2026ChevroletSilverado 15004WDWork Truck",
-      "vin": "1GCPKAEK4TZ454549",
-      "url": "https://willyml1979-dotcom.github.io/preston-chevrolet-buick-gmc-cadillac-ltd-mirror/new/612c0c73941a.html",
-      "condition": "new"
-    },
-    {
-      "name": "New2026ChevroletSilverado 15004WDWork Truck",
-      "vin": "1GCPKAEK8TZ454585",
-      "url": "https://willyml1979-dotcom.github.io/preston-chevrolet-buick-gmc-cadillac-ltd-mirror/new/10119a03a9fb.html",
-      "condition": "new"
-    },
-    {
-      "name": "New2026ChevroletSilverado 15004WDWork Truck",
-      "vin": "3GCNKAEK3TG352134",
-      "url": "https://willyml1979-dotcom.github.io/preston-chevrolet-buick-gmc-cadillac-ltd-mirror/new/466683177fd5.html",
-      "condition": "new"
-    },
-    {
-      "name": "New2026ChevroletSilverado 15004WDWork Truck",
-      "vin": "3GCNKAEK6TG352130",
-      "url": "https://willyml1979-dotcom.github.io/preston-chevrolet-buick-gmc-cadillac-ltd-mirror/new/6ef7d8e20bb6.html",
-      "condition": "new"
-    },
-    {
       "name": "New2026ChevroletSilverado 3500HD4WDHigh Country",
       "vin": "1GC4KVEY1TF336829",
       "url": "https://willyml1979-dotcom.github.io/preston-chevrolet-buick-gmc-cadillac-ltd-mirror/new/38f30847934a.html",
-      "condition": "new"
-    },
-    {
-      "name": "New2026ChevroletSilverado 3500HD4WDLT",
-      "vin": "1GC4KTE72TF355840",
-      "url": "https://willyml1979-dotcom.github.io/preston-chevrolet-buick-gmc-cadillac-ltd-mirror/new/f29dfa201be3.html",
       "condition": "new"
     },
     {
@@ -668,12 +590,6 @@
       "condition": "new"
     },
     {
-      "name": "New2026ChevroletSilverado 3500HD4WDLT",
-      "vin": "2GC4KTEYXT1131943",
-      "url": "https://willyml1979-dotcom.github.io/preston-chevrolet-buick-gmc-cadillac-ltd-mirror/new/1fe010c03909.html",
-      "condition": "new"
-    },
-    {
       "name": "New2026ChevroletSilverado 3500HD4WDLTZ",
       "vin": "2GC4KUEY5T1221569",
       "url": "https://willyml1979-dotcom.github.io/preston-chevrolet-buick-gmc-cadillac-ltd-mirror/new/069461ef2050.html",
@@ -687,20 +603,8 @@
     },
     {
       "name": "New2026ChevroletSilverado 3500HD4WDWork Truck",
-      "vin": "1GC4KSE70TF288407",
-      "url": "https://willyml1979-dotcom.github.io/preston-chevrolet-buick-gmc-cadillac-ltd-mirror/new/11acd5409c6f.html",
-      "condition": "new"
-    },
-    {
-      "name": "New2026ChevroletSilverado 3500HD4WDWork Truck",
       "vin": "1GC4KSE70TF303939",
       "url": "https://willyml1979-dotcom.github.io/preston-chevrolet-buick-gmc-cadillac-ltd-mirror/new/96041dc47c6e.html",
-      "condition": "new"
-    },
-    {
-      "name": "New2026ChevroletSilverado 3500HD4WDWork Truck",
-      "vin": "1GC4KSE75TF288290",
-      "url": "https://willyml1979-dotcom.github.io/preston-chevrolet-buick-gmc-cadillac-ltd-mirror/new/c587af0bc175.html",
       "condition": "new"
     },
     {
@@ -806,12 +710,6 @@
       "condition": "new"
     },
     {
-      "name": "New2026ChevroletTraverseAWDRS",
-      "vin": "1GNEVLKS1TJ295686",
-      "url": "https://willyml1979-dotcom.github.io/preston-chevrolet-buick-gmc-cadillac-ltd-mirror/new/cc0d3c7747f5.html",
-      "condition": "new"
-    },
-    {
       "name": "New2026ChevroletTraverseAWDZ71",
       "vin": "1GNEVJKS2TJ366284",
       "url": "https://willyml1979-dotcom.github.io/preston-chevrolet-buick-gmc-cadillac-ltd-mirror/new/2dad24b4ab78.html",
@@ -897,12 +795,6 @@
     },
     {
       "name": "New2026ChevroletTraxFWD2RS",
-      "vin": "KL77LJE29TC205273",
-      "url": "https://willyml1979-dotcom.github.io/preston-chevrolet-buick-gmc-cadillac-ltd-mirror/new/504002d8e8fb.html",
-      "condition": "new"
-    },
-    {
-      "name": "New2026ChevroletTraxFWD2RS",
       "vin": "KL77LJE2XTC162854",
       "url": "https://willyml1979-dotcom.github.io/preston-chevrolet-buick-gmc-cadillac-ltd-mirror/new/34f5dc06d279.html",
       "condition": "new"
@@ -933,26 +825,8 @@
     },
     {
       "name": "New2026ChevroletTraxFWDLT",
-      "vin": "KL77LHE26TC030893",
-      "url": "https://willyml1979-dotcom.github.io/preston-chevrolet-buick-gmc-cadillac-ltd-mirror/new/5794478bb6dc.html",
-      "condition": "new"
-    },
-    {
-      "name": "New2026ChevroletTraxFWDLT",
-      "vin": "KL77LHE27TC204678",
-      "url": "https://willyml1979-dotcom.github.io/preston-chevrolet-buick-gmc-cadillac-ltd-mirror/new/bb30de190504.html",
-      "condition": "new"
-    },
-    {
-      "name": "New2026ChevroletTraxFWDLT",
       "vin": "KL77LHE2XTC263787",
       "url": "https://willyml1979-dotcom.github.io/preston-chevrolet-buick-gmc-cadillac-ltd-mirror/new/7268ea8dd3a0.html",
-      "condition": "new"
-    },
-    {
-      "name": "New2026GMCAcadiaAWDAT4",
-      "vin": "1GKENPKS7TJ339565",
-      "url": "https://willyml1979-dotcom.github.io/preston-chevrolet-buick-gmc-cadillac-ltd-mirror/new/565f2a301daf.html",
       "condition": "new"
     },
     {
@@ -965,12 +839,6 @@
       "name": "New2026GMCAcadiaAWDDenali",
       "vin": "1GKENRKS0TJ340147",
       "url": "https://willyml1979-dotcom.github.io/preston-chevrolet-buick-gmc-cadillac-ltd-mirror/new/1b9b2124e4a4.html",
-      "condition": "new"
-    },
-    {
-      "name": "New2026GMCAcadiaAWDElevation",
-      "vin": "1GKENNKS1TJ363297",
-      "url": "https://willyml1979-dotcom.github.io/preston-chevrolet-buick-gmc-cadillac-ltd-mirror/new/1f29b8de7c1e.html",
       "condition": "new"
     },
     {
@@ -989,18 +857,6 @@
       "name": "New2026GMCCanyon4WDAT4",
       "vin": "1GTP2DEK8T1131685",
       "url": "https://willyml1979-dotcom.github.io/preston-chevrolet-buick-gmc-cadillac-ltd-mirror/new/2e1fe0a5f42b.html",
-      "condition": "new"
-    },
-    {
-      "name": "New2026GMCCanyon4WDAT4",
-      "vin": "1GTP2DEKXT1279885",
-      "url": "https://willyml1979-dotcom.github.io/preston-chevrolet-buick-gmc-cadillac-ltd-mirror/new/a9180be3d225.html",
-      "condition": "new"
-    },
-    {
-      "name": "New2026GMCCanyon4WDDenali",
-      "vin": "1GTP2FEK1T1270214",
-      "url": "https://willyml1979-dotcom.github.io/preston-chevrolet-buick-gmc-cadillac-ltd-mirror/new/a43b9ee10522.html",
       "condition": "new"
     },
     {
@@ -1065,12 +921,6 @@
     },
     {
       "name": "New2026GMCSavana Cargo VanRWDBASE",
-      "vin": "1GTW7AFP5T1250221",
-      "url": "https://willyml1979-dotcom.github.io/preston-chevrolet-buick-gmc-cadillac-ltd-mirror/new/0c3fdae7fa3d.html",
-      "condition": "new"
-    },
-    {
-      "name": "New2026GMCSavana Cargo VanRWDBASE",
       "vin": "1GTW7AFP8T1250259",
       "url": "https://willyml1979-dotcom.github.io/preston-chevrolet-buick-gmc-cadillac-ltd-mirror/new/3bf6bc355146.html",
       "condition": "new"
@@ -1088,12 +938,6 @@
       "condition": "new"
     },
     {
-      "name": "New2026GMCSierra 15004WDDenali",
-      "vin": "3GTUUGE80TG484927",
-      "url": "https://willyml1979-dotcom.github.io/preston-chevrolet-buick-gmc-cadillac-ltd-mirror/new/32519a9c3b98.html",
-      "condition": "new"
-    },
-    {
       "name": "New2026GMCSierra 15004WDElevation",
       "vin": "1GTUUCED1TZ452798",
       "url": "https://willyml1979-dotcom.github.io/preston-chevrolet-buick-gmc-cadillac-ltd-mirror/new/58418380846a.html",
@@ -1107,62 +951,32 @@
     },
     {
       "name": "New2026GMCSierra 15004WDElevation",
+      "vin": "1GTUUCED5TZ417732",
+      "url": "https://willyml1979-dotcom.github.io/preston-chevrolet-buick-gmc-cadillac-ltd-mirror/new/6617a2d1aec3.html",
+      "condition": "new"
+    },
+    {
+      "name": "New2026GMCSierra 15004WDElevation",
       "vin": "3GTUUCED4TG395237",
       "url": "https://willyml1979-dotcom.github.io/preston-chevrolet-buick-gmc-cadillac-ltd-mirror/new/ed128696a4fc.html",
       "condition": "new"
     },
     {
-      "name": "New2026GMCSierra 15004WDPro",
-      "vin": "3GTPUAEK3TG384021",
-      "url": "https://willyml1979-dotcom.github.io/preston-chevrolet-buick-gmc-cadillac-ltd-mirror/new/513fda32cefa.html",
+      "name": "New2026GMCSierra 15004WDSLT",
+      "vin": "1GTUUDED3TZ589036",
+      "url": "https://willyml1979-dotcom.github.io/preston-chevrolet-buick-gmc-cadillac-ltd-mirror/new/3dfa5209349e.html",
       "condition": "new"
     },
     {
-      "name": "New2026GMCSierra 15004WDPro",
-      "vin": "3GTPUAEK5TG384019",
-      "url": "https://willyml1979-dotcom.github.io/preston-chevrolet-buick-gmc-cadillac-ltd-mirror/new/4ef68f9427b2.html",
+      "name": "New2026GMCSierra 15004WDSLT",
+      "vin": "1GTUUDED8TZ585046",
+      "url": "https://willyml1979-dotcom.github.io/preston-chevrolet-buick-gmc-cadillac-ltd-mirror/new/272824c67a0d.html",
       "condition": "new"
     },
     {
-      "name": "New2026GMCSierra 15004WDPro",
-      "vin": "3GTPUAEK6TG383851",
-      "url": "https://willyml1979-dotcom.github.io/preston-chevrolet-buick-gmc-cadillac-ltd-mirror/new/941191e7e44e.html",
-      "condition": "new"
-    },
-    {
-      "name": "New2026GMCSierra 15004WDPro",
-      "vin": "3GTPUAEK7TG384023",
-      "url": "https://willyml1979-dotcom.github.io/preston-chevrolet-buick-gmc-cadillac-ltd-mirror/new/975d7a500154.html",
-      "condition": "new"
-    },
-    {
-      "name": "New2026GMCSierra 15004WDPro",
-      "vin": "3GTPUAEK8TG383849",
-      "url": "https://willyml1979-dotcom.github.io/preston-chevrolet-buick-gmc-cadillac-ltd-mirror/new/ccb4e5bbc06c.html",
-      "condition": "new"
-    },
-    {
-      "name": "New2026GMCSierra 15004WDPro",
-      "vin": "3GTPUAEKXTG378829",
-      "url": "https://willyml1979-dotcom.github.io/preston-chevrolet-buick-gmc-cadillac-ltd-mirror/new/2d996da3fc99.html",
-      "condition": "new"
-    },
-    {
-      "name": "New2026GMCSierra 15004WDPro",
-      "vin": "3GTPUAEKXTG383853",
-      "url": "https://willyml1979-dotcom.github.io/preston-chevrolet-buick-gmc-cadillac-ltd-mirror/new/9dc558fd323b.html",
-      "condition": "new"
-    },
-    {
-      "name": "New2026GMCSierra 15004WDPro",
-      "vin": "3GTUUAED8TG525721",
-      "url": "https://willyml1979-dotcom.github.io/preston-chevrolet-buick-gmc-cadillac-ltd-mirror/new/80e79a6c55e5.html",
-      "condition": "new"
-    },
-    {
-      "name": "New2026GMCSierra 15004WDPro",
-      "vin": "3GTUUAEDXTG525722",
-      "url": "https://willyml1979-dotcom.github.io/preston-chevrolet-buick-gmc-cadillac-ltd-mirror/new/0a0c752de40e.html",
+      "name": "New2026GMCSierra 15004WDSLT",
+      "vin": "1GTUUDEDXTZ588658",
+      "url": "https://willyml1979-dotcom.github.io/preston-chevrolet-buick-gmc-cadillac-ltd-mirror/new/145a516e9a5b.html",
       "condition": "new"
     },
     {
@@ -1364,75 +1178,33 @@
       "condition": "new"
     },
     {
-      "name": "New2026GMCYukon XL4WDElevation",
-      "vin": "1GKS2GKD9TR425572",
-      "url": "https://willyml1979-dotcom.github.io/preston-chevrolet-buick-gmc-cadillac-ltd-mirror/new/92c6407a23bf.html",
-      "condition": "new"
-    },
-    {
-      "name": "New2027BuickEnclaveAWDSport Touring",
-      "vin": "5GAEVBKS9VJ142447",
-      "url": "https://willyml1979-dotcom.github.io/preston-chevrolet-buick-gmc-cadillac-ltd-mirror/new/d04c17ed6227.html",
-      "condition": "new"
-    },
-    {
-      "name": "New2027ChevroletBoltFWDLT",
-      "vin": "1G1FY6EV8VF128901",
-      "url": "https://willyml1979-dotcom.github.io/preston-chevrolet-buick-gmc-cadillac-ltd-mirror/new/534b4dd512a4.html",
-      "condition": "new"
-    },
-    {
-      "name": "New2027ChevroletCorvetteRWD1LT",
-      "vin": "1G1YA2D56V5102455",
-      "url": "https://willyml1979-dotcom.github.io/preston-chevrolet-buick-gmc-cadillac-ltd-mirror/new/df37456aab24.html",
-      "condition": "new"
-    },
-    {
-      "name": "New2027ChevroletCorvetteRWD2LT",
-      "vin": "1G1YT3D54V5301827",
-      "url": "https://willyml1979-dotcom.github.io/preston-chevrolet-buick-gmc-cadillac-ltd-mirror/new/e1413612a93d.html",
-      "condition": "new"
-    },
-    {
-      "name": "New2027ChevroletCorvetteRWD3LT",
-      "vin": "1G1YV2D55V5300822",
-      "url": "https://willyml1979-dotcom.github.io/preston-chevrolet-buick-gmc-cadillac-ltd-mirror/new/b4348fb85968.html",
-      "condition": "new"
-    },
-    {
       "name": "New2027ChevroletEquinoxAWDAWD LT",
       "vin": "3GNAXPEGXVL115804",
       "url": "https://willyml1979-dotcom.github.io/preston-chevrolet-buick-gmc-cadillac-ltd-mirror/new/6758c2677e11.html",
       "condition": "new"
     },
     {
-      "name": "New2027ChevroletEquinoxAWDAWD RS",
-      "vin": "3GNAXTEG1VL157772",
-      "url": "https://willyml1979-dotcom.github.io/preston-chevrolet-buick-gmc-cadillac-ltd-mirror/new/0145f6dc3643.html",
-      "condition": "new"
-    },
-    {
-      "name": "New2027ChevroletEquinoxAWDAWD RS",
-      "vin": "3GNAXTEG1VL197267",
-      "url": "https://willyml1979-dotcom.github.io/preston-chevrolet-buick-gmc-cadillac-ltd-mirror/new/aa3c334f391c.html",
-      "condition": "new"
-    },
-    {
-      "name": "New2027ChevroletEquinoxAWDAWD RS",
-      "vin": "3GNAXTEG4VL176980",
-      "url": "https://willyml1979-dotcom.github.io/preston-chevrolet-buick-gmc-cadillac-ltd-mirror/new/d111fd83e078.html",
+      "name": "New2027ChevroletEquinox EVFWDLT1 w/PCY",
+      "vin": "3GN7DMRP0VS121953",
+      "url": "https://willyml1979-dotcom.github.io/preston-chevrolet-buick-gmc-cadillac-ltd-mirror/new/a8a23d9b1430.html",
       "condition": "new"
     },
     {
       "name": "New2027ChevroletEquinox EVFWDLT1 w/PCY",
-      "vin": "3GN7DMRP0VS115540",
-      "url": "https://willyml1979-dotcom.github.io/preston-chevrolet-buick-gmc-cadillac-ltd-mirror/new/e4f34424d0ab.html",
+      "vin": "3GN7DMRP0VS121967",
+      "url": "https://willyml1979-dotcom.github.io/preston-chevrolet-buick-gmc-cadillac-ltd-mirror/new/2d10b232def9.html",
       "condition": "new"
     },
     {
       "name": "New2027ChevroletEquinox EVFWDLT1 w/PCY",
-      "vin": "3GN7DMRP3VS111367",
-      "url": "https://willyml1979-dotcom.github.io/preston-chevrolet-buick-gmc-cadillac-ltd-mirror/new/f80d4af627d7.html",
+      "vin": "3GN7DMRP1VS122223",
+      "url": "https://willyml1979-dotcom.github.io/preston-chevrolet-buick-gmc-cadillac-ltd-mirror/new/34b1bf55146e.html",
+      "condition": "new"
+    },
+    {
+      "name": "New2027ChevroletEquinox EVFWDLT1 w/PCY",
+      "vin": "3GN7DMRP2VS121985",
+      "url": "https://willyml1979-dotcom.github.io/preston-chevrolet-buick-gmc-cadillac-ltd-mirror/new/d4bb2ff5151a.html",
       "condition": "new"
     },
     {
@@ -1443,8 +1215,68 @@
     },
     {
       "name": "New2027ChevroletEquinox EVFWDLT1 w/PCY",
+      "vin": "3GN7DMRP3VS122210",
+      "url": "https://willyml1979-dotcom.github.io/preston-chevrolet-buick-gmc-cadillac-ltd-mirror/new/9c2cdc631d3e.html",
+      "condition": "new"
+    },
+    {
+      "name": "New2027ChevroletEquinox EVFWDLT1 w/PCY",
+      "vin": "3GN7DMRP3VS122241",
+      "url": "https://willyml1979-dotcom.github.io/preston-chevrolet-buick-gmc-cadillac-ltd-mirror/new/18dbd88b73ef.html",
+      "condition": "new"
+    },
+    {
+      "name": "New2027ChevroletEquinox EVFWDLT1 w/PCY",
+      "vin": "3GN7DMRP4VS121938",
+      "url": "https://willyml1979-dotcom.github.io/preston-chevrolet-buick-gmc-cadillac-ltd-mirror/new/bb62c314456e.html",
+      "condition": "new"
+    },
+    {
+      "name": "New2027ChevroletEquinox EVFWDLT1 w/PCY",
+      "vin": "3GN7DMRP4VS122278",
+      "url": "https://willyml1979-dotcom.github.io/preston-chevrolet-buick-gmc-cadillac-ltd-mirror/new/3a24380cfeb0.html",
+      "condition": "new"
+    },
+    {
+      "name": "New2027ChevroletEquinox EVFWDLT1 w/PCY",
+      "vin": "3GN7DMRP5VS122242",
+      "url": "https://willyml1979-dotcom.github.io/preston-chevrolet-buick-gmc-cadillac-ltd-mirror/new/e1890e7dfa33.html",
+      "condition": "new"
+    },
+    {
+      "name": "New2027ChevroletEquinox EVFWDLT1 w/PCY",
       "vin": "3GN7DMRP6VS116644",
       "url": "https://willyml1979-dotcom.github.io/preston-chevrolet-buick-gmc-cadillac-ltd-mirror/new/c268b5f5027a.html",
+      "condition": "new"
+    },
+    {
+      "name": "New2027ChevroletEquinox EVFWDLT1 w/PCY",
+      "vin": "3GN7DMRP6VS122203",
+      "url": "https://willyml1979-dotcom.github.io/preston-chevrolet-buick-gmc-cadillac-ltd-mirror/new/ee171456849d.html",
+      "condition": "new"
+    },
+    {
+      "name": "New2027ChevroletEquinox EVFWDLT1 w/PCY",
+      "vin": "3GN7DMRP7VS121982",
+      "url": "https://willyml1979-dotcom.github.io/preston-chevrolet-buick-gmc-cadillac-ltd-mirror/new/2daf9f1c44c8.html",
+      "condition": "new"
+    },
+    {
+      "name": "New2027ChevroletEquinox EVFWDLT1 w/PCY",
+      "vin": "3GN7DMRP7VS122260",
+      "url": "https://willyml1979-dotcom.github.io/preston-chevrolet-buick-gmc-cadillac-ltd-mirror/new/5457f00c7d45.html",
+      "condition": "new"
+    },
+    {
+      "name": "New2027ChevroletEquinox EVFWDLT1 w/PCY",
+      "vin": "3GN7DMRP8VS122204",
+      "url": "https://willyml1979-dotcom.github.io/preston-chevrolet-buick-gmc-cadillac-ltd-mirror/new/ba844915d2ea.html",
+      "condition": "new"
+    },
+    {
+      "name": "New2027ChevroletEquinox EVFWDLT1 w/PCY",
+      "vin": "3GN7DMRP8VS122249",
+      "url": "https://willyml1979-dotcom.github.io/preston-chevrolet-buick-gmc-cadillac-ltd-mirror/new/f3026c3d20a9.html",
       "condition": "new"
     },
     {
@@ -1455,8 +1287,32 @@
     },
     {
       "name": "New2027ChevroletEquinox EVFWDLT1 w/PCY",
+      "vin": "3GN7DMRP9VS121983",
+      "url": "https://willyml1979-dotcom.github.io/preston-chevrolet-buick-gmc-cadillac-ltd-mirror/new/2bb0ef998d36.html",
+      "condition": "new"
+    },
+    {
+      "name": "New2027ChevroletEquinox EVFWDLT1 w/PCY",
+      "vin": "3GN7DMRP9VS122230",
+      "url": "https://willyml1979-dotcom.github.io/preston-chevrolet-buick-gmc-cadillac-ltd-mirror/new/34dd0ee9a9af.html",
+      "condition": "new"
+    },
+    {
+      "name": "New2027ChevroletEquinox EVFWDLT1 w/PCY",
+      "vin": "3GN7DMRP9VS122258",
+      "url": "https://willyml1979-dotcom.github.io/preston-chevrolet-buick-gmc-cadillac-ltd-mirror/new/2216d7717f8b.html",
+      "condition": "new"
+    },
+    {
+      "name": "New2027ChevroletEquinox EVFWDLT1 w/PCY",
       "vin": "3GN7DMRPXVS115562",
       "url": "https://willyml1979-dotcom.github.io/preston-chevrolet-buick-gmc-cadillac-ltd-mirror/new/12fd13e7291b.html",
+      "condition": "new"
+    },
+    {
+      "name": "New2027ChevroletEquinox EVFWDLT1 w/PCY",
+      "vin": "3GN7DMRPXVS122205",
+      "url": "https://willyml1979-dotcom.github.io/preston-chevrolet-buick-gmc-cadillac-ltd-mirror/new/5615bc105ac7.html",
       "condition": "new"
     },
     {
@@ -1466,9 +1322,51 @@
       "condition": "new"
     },
     {
-      "name": "New2027ChevroletEquinox EVAWDLT1 w/PCY",
-      "vin": "3GN7DMRR5VS116667",
-      "url": "https://willyml1979-dotcom.github.io/preston-chevrolet-buick-gmc-cadillac-ltd-mirror/new/5553267f55cd.html",
+      "name": "New2027ChevroletEquinox EVFWDRS",
+      "vin": "3GN7DSRP0VS124100",
+      "url": "https://willyml1979-dotcom.github.io/preston-chevrolet-buick-gmc-cadillac-ltd-mirror/new/b89ef4917e10.html",
+      "condition": "new"
+    },
+    {
+      "name": "New2027ChevroletEquinox EVFWDRS",
+      "vin": "3GN7DSRP2VS124079",
+      "url": "https://willyml1979-dotcom.github.io/preston-chevrolet-buick-gmc-cadillac-ltd-mirror/new/781102e3cd79.html",
+      "condition": "new"
+    },
+    {
+      "name": "New2027ChevroletEquinox EVFWDRS",
+      "vin": "3GN7DSRP3VS124124",
+      "url": "https://willyml1979-dotcom.github.io/preston-chevrolet-buick-gmc-cadillac-ltd-mirror/new/81c3cd5abb48.html",
+      "condition": "new"
+    },
+    {
+      "name": "New2027ChevroletEquinox EVFWDRS",
+      "vin": "3GN7DSRP3VS124138",
+      "url": "https://willyml1979-dotcom.github.io/preston-chevrolet-buick-gmc-cadillac-ltd-mirror/new/12e13dbf7cc6.html",
+      "condition": "new"
+    },
+    {
+      "name": "New2027ChevroletEquinox EVFWDRS",
+      "vin": "3GN7DSRP4VS124536",
+      "url": "https://willyml1979-dotcom.github.io/preston-chevrolet-buick-gmc-cadillac-ltd-mirror/new/61c14c8a82b4.html",
+      "condition": "new"
+    },
+    {
+      "name": "New2027ChevroletEquinox EVFWDRS",
+      "vin": "3GN7DSRP7VS124157",
+      "url": "https://willyml1979-dotcom.github.io/preston-chevrolet-buick-gmc-cadillac-ltd-mirror/new/edd4e62c742f.html",
+      "condition": "new"
+    },
+    {
+      "name": "New2027ChevroletEquinox EVFWDRS",
+      "vin": "3GN7DSRP7VS124529",
+      "url": "https://willyml1979-dotcom.github.io/preston-chevrolet-buick-gmc-cadillac-ltd-mirror/new/c93c83c8c159.html",
+      "condition": "new"
+    },
+    {
+      "name": "New2027ChevroletEquinox EVFWDRS",
+      "vin": "3GN7DSRP9VS124175",
+      "url": "https://willyml1979-dotcom.github.io/preston-chevrolet-buick-gmc-cadillac-ltd-mirror/new/7a5884260b7b.html",
       "condition": "new"
     },
     {
@@ -1490,21 +1388,15 @@
       "condition": "new"
     },
     {
-      "name": "New2027ChevroletTahoe4WDHigh Country",
-      "vin": "1GNS6TKL9VR110264",
-      "url": "https://willyml1979-dotcom.github.io/preston-chevrolet-buick-gmc-cadillac-ltd-mirror/new/2d71c89af99b.html",
+      "name": "New2027ChevroletSilverado 15004WDZR2",
+      "vin": "3GCUKHEN0VG117224",
+      "url": "https://willyml1979-dotcom.github.io/preston-chevrolet-buick-gmc-cadillac-ltd-mirror/new/6bf0dcf32c31.html",
       "condition": "new"
     },
     {
-      "name": "New2027ChevroletTahoe4WDPremier",
-      "vin": "1GNS6SKD5VR117683",
-      "url": "https://willyml1979-dotcom.github.io/preston-chevrolet-buick-gmc-cadillac-ltd-mirror/new/191800357c39.html",
-      "condition": "new"
-    },
-    {
-      "name": "New2027ChevroletTahoe4WDRST",
-      "vin": "1GNS6RKD5VR114937",
-      "url": "https://willyml1979-dotcom.github.io/preston-chevrolet-buick-gmc-cadillac-ltd-mirror/new/4b239c247357.html",
+      "name": "New2027ChevroletSilverado 15004WDZR2",
+      "vin": "3GCUKHEN1VG122979",
+      "url": "https://willyml1979-dotcom.github.io/preston-chevrolet-buick-gmc-cadillac-ltd-mirror/new/fb59e93c18ee.html",
       "condition": "new"
     },
     {
@@ -1515,20 +1407,8 @@
     },
     {
       "name": "New2027ChevroletTraverseAWDZ71",
-      "vin": "1GNEVJKS1VJ157976",
-      "url": "https://willyml1979-dotcom.github.io/preston-chevrolet-buick-gmc-cadillac-ltd-mirror/new/02009eca5338.html",
-      "condition": "new"
-    },
-    {
-      "name": "New2027ChevroletTraverseAWDZ71",
       "vin": "1GNEVJKS1VJ203614",
       "url": "https://willyml1979-dotcom.github.io/preston-chevrolet-buick-gmc-cadillac-ltd-mirror/new/e8b8771bfabc.html",
-      "condition": "new"
-    },
-    {
-      "name": "New2027ChevroletTraverseAWDZ71",
-      "vin": "1GNEVJKS5VJ144485",
-      "url": "https://willyml1979-dotcom.github.io/preston-chevrolet-buick-gmc-cadillac-ltd-mirror/new/b7eeea793674.html",
       "condition": "new"
     },
     {
@@ -1544,15 +1424,21 @@
       "condition": "new"
     },
     {
-      "name": "New2027GMCCanyon4WDAT4",
-      "vin": "1GTP2DEE7V1118701",
-      "url": "https://willyml1979-dotcom.github.io/preston-chevrolet-buick-gmc-cadillac-ltd-mirror/new/4a09d2644052.html",
+      "name": "New2027GMCCanyon4WDElevation",
+      "vin": "1GTP2BEE9V1122026",
+      "url": "https://willyml1979-dotcom.github.io/preston-chevrolet-buick-gmc-cadillac-ltd-mirror/new/081a7a382e19.html",
       "condition": "new"
     },
     {
       "name": "New2027GMCCanyon4WDElevation",
-      "vin": "1GTP2BEE9V1122026",
-      "url": "https://willyml1979-dotcom.github.io/preston-chevrolet-buick-gmc-cadillac-ltd-mirror/new/081a7a382e19.html",
+      "vin": "1GTP2BEE9V1138923",
+      "url": "https://willyml1979-dotcom.github.io/preston-chevrolet-buick-gmc-cadillac-ltd-mirror/new/467183a18102.html",
+      "condition": "new"
+    },
+    {
+      "name": "New2027GMCCanyon4WDElevation",
+      "vin": "1GTP2BEEXV1138817",
+      "url": "https://willyml1979-dotcom.github.io/preston-chevrolet-buick-gmc-cadillac-ltd-mirror/new/881b25e549aa.html",
       "condition": "new"
     },
     {
@@ -1574,21 +1460,27 @@
       "condition": "new"
     },
     {
-      "name": "New2027GMCTerrainAWDAWD AT4",
-      "vin": "3GKALYEG7VL216782",
-      "url": "https://willyml1979-dotcom.github.io/preston-chevrolet-buick-gmc-cadillac-ltd-mirror/new/b8fb56e354ec.html",
+      "name": "New2027GMCSierra 15004WDAT4",
+      "vin": "3GTUUPE83VG127146",
+      "url": "https://willyml1979-dotcom.github.io/preston-chevrolet-buick-gmc-cadillac-ltd-mirror/new/b98680e5e5fb.html",
+      "condition": "new"
+    },
+    {
+      "name": "New2027GMCSierra 15004WDAT4",
+      "vin": "3GTUUPE87VG127053",
+      "url": "https://willyml1979-dotcom.github.io/preston-chevrolet-buick-gmc-cadillac-ltd-mirror/new/aeb4da300697.html",
+      "condition": "new"
+    },
+    {
+      "name": "New2027GMCSierra 15004WDDenali",
+      "vin": "3GTUULE89VG127368",
+      "url": "https://willyml1979-dotcom.github.io/preston-chevrolet-buick-gmc-cadillac-ltd-mirror/new/f55dd0213f5a.html",
       "condition": "new"
     },
     {
       "name": "New2027GMCTerrainAWDAWD AT4",
       "vin": "3GKALYEG8VL216662",
       "url": "https://willyml1979-dotcom.github.io/preston-chevrolet-buick-gmc-cadillac-ltd-mirror/new/fe86a23c4c7f.html",
-      "condition": "new"
-    },
-    {
-      "name": "New2027GMCTerrainAWDAWD Denali",
-      "vin": "3GKALZEG1VL208957",
-      "url": "https://willyml1979-dotcom.github.io/preston-chevrolet-buick-gmc-cadillac-ltd-mirror/new/c0e6a9e9bd90.html",
       "condition": "new"
     },
     {
@@ -1601,6 +1493,12 @@
       "name": "New2027GMCYukon4WDAT4",
       "vin": "1GKS2CKD4VR169868",
       "url": "https://willyml1979-dotcom.github.io/preston-chevrolet-buick-gmc-cadillac-ltd-mirror/new/ce5920a5ccf4.html",
+      "condition": "new"
+    },
+    {
+      "name": "New2027GMCYukon4WDDenali",
+      "vin": "1GKS2DK84VR103894",
+      "url": "https://willyml1979-dotcom.github.io/preston-chevrolet-buick-gmc-cadillac-ltd-mirror/new/35fd03dbe000.html",
       "condition": "new"
     },
     {
@@ -2420,6 +2318,24 @@
       "condition": "new"
     },
     {
+      "name": "2026 Chevrolet Silverado 1500 for sale near Surrey & Maple Ridge, BC 3GCPKBEK3TG235958 - Preston Chevrolet Buick GMC Cadillac.",
+      "vin": "3GCPKBEK3TG235958",
+      "url": "https://willyml1979-dotcom.github.io/preston-chevrolet-buick-gmc-cadillac-ltd-mirror/new/854a37846a55.html",
+      "year": 2026,
+      "make": "Chevrolet",
+      "model": "Silverado 1500",
+      "condition": "new"
+    },
+    {
+      "name": "2026 Chevrolet Silverado 1500 for sale near Surrey & Maple Ridge, BC 3GCUKFED9TG395953 - Preston Chevrolet Buick GMC Cadillac.",
+      "vin": "3GCUKFED9TG395953",
+      "url": "https://willyml1979-dotcom.github.io/preston-chevrolet-buick-gmc-cadillac-ltd-mirror/new/ffc3a673f483.html",
+      "year": 2026,
+      "make": "Chevrolet",
+      "model": "Silverado 1500",
+      "condition": "new"
+    },
+    {
       "name": "2026 Chevrolet Trax for sale near Surrey & Maple Ridge, BC KL77LHE29TC284050 - Preston Chevrolet Buick GMC Cadillac.",
       "vin": "KL77LHE29TC284050",
       "url": "https://willyml1979-dotcom.github.io/preston-chevrolet-buick-gmc-cadillac-ltd-mirror/new/a8f6a2398d54.html",
@@ -2447,15 +2363,6 @@
       "condition": "new"
     },
     {
-      "name": "2026 GMC Sierra 1500 for sale near Surrey & Maple Ridge, BC 3GTUUGEL7TG239871 - Preston Chevrolet Buick GMC Cadillac.",
-      "vin": "3GTUUGEL7TG239871",
-      "url": "https://willyml1979-dotcom.github.io/preston-chevrolet-buick-gmc-cadillac-ltd-mirror/new/e73f5be65c12.html",
-      "year": 2026,
-      "make": "GMC",
-      "model": "Sierra 1500",
-      "condition": "new"
-    },
-    {
       "name": "2026 GMC Sierra 1500 for sale near Surrey & Maple Ridge, BC 1GTPUAEK4TZ266639 - Preston Chevrolet Buick GMC Cadillac.",
       "vin": "1GTPUAEK4TZ266639",
       "url": "https://willyml1979-dotcom.github.io/preston-chevrolet-buick-gmc-cadillac-ltd-mirror/new/6124454e4b06.html",
@@ -2477,15 +2384,6 @@
       "name": "2026 GMC Sierra 1500 for sale near Surrey & Maple Ridge, BC 3GTUUBED7TG258495 - Preston Chevrolet Buick GMC Cadillac.",
       "vin": "3GTUUBED7TG258495",
       "url": "https://willyml1979-dotcom.github.io/preston-chevrolet-buick-gmc-cadillac-ltd-mirror/new/6a0942ab0474.html",
-      "year": 2026,
-      "make": "GMC",
-      "model": "Sierra 1500",
-      "condition": "new"
-    },
-    {
-      "name": "2026 GMC Sierra 1500 for sale near Surrey & Maple Ridge, BC 3GTUUBEDXTG114844 - Preston Chevrolet Buick GMC Cadillac.",
-      "vin": "3GTUUBEDXTG114844",
-      "url": "https://willyml1979-dotcom.github.io/preston-chevrolet-buick-gmc-cadillac-ltd-mirror/new/0d337b6e7b60.html",
       "year": 2026,
       "make": "GMC",
       "model": "Sierra 1500",
@@ -2645,6 +2543,15 @@
       "condition": "new"
     },
     {
+      "name": "2026 GMC Yukon for sale near Surrey & Maple Ridge, BC 1GKS2DKL7TR443073 - Preston Chevrolet Buick GMC Cadillac.",
+      "vin": "1GKS2DKL7TR443073",
+      "url": "https://willyml1979-dotcom.github.io/preston-chevrolet-buick-gmc-cadillac-ltd-mirror/new/c44eaba75520.html",
+      "year": 2026,
+      "make": "GMC",
+      "model": "Yukon",
+      "condition": "new"
+    },
+    {
       "name": "2026 GMC Yukon for sale near Surrey & Maple Ridge, BC 1GKS2DKLXTR412089 - Preston Chevrolet Buick GMC Cadillac.",
       "vin": "1GKS2DKLXTR412089",
       "url": "https://willyml1979-dotcom.github.io/preston-chevrolet-buick-gmc-cadillac-ltd-mirror/new/da6ad1e6567a.html",
@@ -2663,15 +2570,6 @@
       "condition": "new"
     },
     {
-      "name": "2026 GMC Yukon XL for sale near Surrey & Maple Ridge, BC 1GKS2KKL5TR406429 - Preston Chevrolet Buick GMC Cadillac.",
-      "vin": "1GKS2KKL5TR406429",
-      "url": "https://willyml1979-dotcom.github.io/preston-chevrolet-buick-gmc-cadillac-ltd-mirror/new/13cb4b55a29c.html",
-      "year": 2026,
-      "make": "GMC",
-      "model": "Yukon XL",
-      "condition": "new"
-    },
-    {
       "name": "2026 Mercedes-Benz GLA for sale near Surrey & Maple Ridge, BC W1N4N4HBXTJ764865 - Preston Chevrolet Buick GMC Cadillac.",
       "vin": "W1N4N4HBXTJ764865",
       "url": "https://willyml1979-dotcom.github.io/preston-chevrolet-buick-gmc-cadillac-ltd-mirror/used/8c6143de3400.html",
@@ -2683,12 +2581,174 @@
       "price_currency": "CAD"
     },
     {
-      "name": "2027 Chevrolet Equinox EV for sale near Surrey & Maple Ridge, BC 3GN7DMRP1VS109200 - Preston Chevrolet Buick GMC Cadillac.",
-      "vin": "3GN7DMRP1VS109200",
-      "url": "https://willyml1979-dotcom.github.io/preston-chevrolet-buick-gmc-cadillac-ltd-mirror/new/73929772e54d.html",
+      "name": "2027 Buick Enclave for sale near Surrey & Maple Ridge, BC 5GAEVBKS9VJ142447 - Preston Chevrolet Buick GMC Cadillac.",
+      "vin": "5GAEVBKS9VJ142447",
+      "url": "https://willyml1979-dotcom.github.io/preston-chevrolet-buick-gmc-cadillac-ltd-mirror/new/d04c17ed6227.html",
+      "year": 2027,
+      "make": "Buick",
+      "model": "Enclave",
+      "condition": "new"
+    },
+    {
+      "name": "2027 Chevrolet Corvette for sale near Surrey & Maple Ridge, BC 1G1YA2D56V5102455 - Preston Chevrolet Buick GMC Cadillac.",
+      "vin": "1G1YA2D56V5102455",
+      "url": "https://willyml1979-dotcom.github.io/preston-chevrolet-buick-gmc-cadillac-ltd-mirror/new/df37456aab24.html",
+      "year": 2027,
+      "make": "Chevrolet",
+      "model": "Corvette",
+      "condition": "new"
+    },
+    {
+      "name": "2027 Chevrolet Corvette for sale near Surrey & Maple Ridge, BC 1G1YT3D54V5301827 - Preston Chevrolet Buick GMC Cadillac.",
+      "vin": "1G1YT3D54V5301827",
+      "url": "https://willyml1979-dotcom.github.io/preston-chevrolet-buick-gmc-cadillac-ltd-mirror/new/e1413612a93d.html",
+      "year": 2027,
+      "make": "Chevrolet",
+      "model": "Corvette",
+      "condition": "new"
+    },
+    {
+      "name": "2027 Chevrolet Corvette for sale near Surrey & Maple Ridge, BC 1G1YV2D55V5300822 - Preston Chevrolet Buick GMC Cadillac.",
+      "vin": "1G1YV2D55V5300822",
+      "url": "https://willyml1979-dotcom.github.io/preston-chevrolet-buick-gmc-cadillac-ltd-mirror/new/b4348fb85968.html",
+      "year": 2027,
+      "make": "Chevrolet",
+      "model": "Corvette",
+      "condition": "new"
+    },
+    {
+      "name": "2027 Chevrolet Equinox for sale near Surrey & Maple Ridge, BC 3GNAXTEG1VL157772 - Preston Chevrolet Buick GMC Cadillac.",
+      "vin": "3GNAXTEG1VL157772",
+      "url": "https://willyml1979-dotcom.github.io/preston-chevrolet-buick-gmc-cadillac-ltd-mirror/new/0145f6dc3643.html",
+      "year": 2027,
+      "make": "Chevrolet",
+      "model": "Equinox",
+      "condition": "new"
+    },
+    {
+      "name": "2027 Chevrolet Equinox for sale near Surrey & Maple Ridge, BC 3GNAXTEG1VL197267 - Preston Chevrolet Buick GMC Cadillac.",
+      "vin": "3GNAXTEG1VL197267",
+      "url": "https://willyml1979-dotcom.github.io/preston-chevrolet-buick-gmc-cadillac-ltd-mirror/new/aa3c334f391c.html",
+      "year": 2027,
+      "make": "Chevrolet",
+      "model": "Equinox",
+      "condition": "new"
+    },
+    {
+      "name": "2027 Chevrolet Equinox EV for sale near Surrey & Maple Ridge, BC 3GN7DMRP2VS121954 - Preston Chevrolet Buick GMC Cadillac.",
+      "vin": "3GN7DMRP2VS121954",
+      "url": "https://willyml1979-dotcom.github.io/preston-chevrolet-buick-gmc-cadillac-ltd-mirror/new/7559965ff5b7.html",
       "year": 2027,
       "make": "Chevrolet",
       "model": "Equinox EV",
+      "condition": "new"
+    },
+    {
+      "name": "2027 Chevrolet Equinox EV for sale near Surrey & Maple Ridge, BC 3GN7DMRP4VS115539 - Preston Chevrolet Buick GMC Cadillac.",
+      "vin": "3GN7DMRP4VS115539",
+      "url": "https://willyml1979-dotcom.github.io/preston-chevrolet-buick-gmc-cadillac-ltd-mirror/new/9b0b70fbda75.html",
+      "year": 2027,
+      "make": "Chevrolet",
+      "model": "Equinox EV",
+      "condition": "new"
+    },
+    {
+      "name": "2027 Chevrolet Equinox EV for sale near Surrey & Maple Ridge, BC 3GN7DMRP8VS115561 - Preston Chevrolet Buick GMC Cadillac.",
+      "vin": "3GN7DMRP8VS115561",
+      "url": "https://willyml1979-dotcom.github.io/preston-chevrolet-buick-gmc-cadillac-ltd-mirror/new/ed4c07cafa88.html",
+      "year": 2027,
+      "make": "Chevrolet",
+      "model": "Equinox EV",
+      "condition": "new"
+    },
+    {
+      "name": "2027 Chevrolet Equinox EV for sale near Surrey & Maple Ridge, BC 3GN7DMRPXVS122222 - Preston Chevrolet Buick GMC Cadillac.",
+      "vin": "3GN7DMRPXVS122222",
+      "url": "https://willyml1979-dotcom.github.io/preston-chevrolet-buick-gmc-cadillac-ltd-mirror/new/57b266e83fad.html",
+      "year": 2027,
+      "make": "Chevrolet",
+      "model": "Equinox EV",
+      "condition": "new"
+    },
+    {
+      "name": "2027 Chevrolet Express Cargo Van for sale near Surrey & Maple Ridge, BC 1GCWGAFP4V1121289 - Preston Chevrolet Buick GMC Cadillac.",
+      "vin": "1GCWGAFP4V1121289",
+      "url": "https://willyml1979-dotcom.github.io/preston-chevrolet-buick-gmc-cadillac-ltd-mirror/new/c584ad27950e.html",
+      "year": 2027,
+      "make": "Chevrolet",
+      "model": "Express",
+      "condition": "new"
+    },
+    {
+      "name": "2027 Chevrolet Silverado 1500 for sale near Surrey & Maple Ridge, BC 3GCUKFE82VG119636 - Preston Chevrolet Buick GMC Cadillac.",
+      "vin": "3GCUKFE82VG119636",
+      "url": "https://willyml1979-dotcom.github.io/preston-chevrolet-buick-gmc-cadillac-ltd-mirror/new/bd1c6e612e2d.html",
+      "year": 2027,
+      "make": "Chevrolet",
+      "model": "Silverado 1500",
+      "condition": "new"
+    },
+    {
+      "name": "2027 Chevrolet Tahoe for sale near Surrey & Maple Ridge, BC 1GNS6TKL9VR110264 - Preston Chevrolet Buick GMC Cadillac.",
+      "vin": "1GNS6TKL9VR110264",
+      "url": "https://willyml1979-dotcom.github.io/preston-chevrolet-buick-gmc-cadillac-ltd-mirror/new/2d71c89af99b.html",
+      "year": 2027,
+      "make": "Chevrolet",
+      "model": "Tahoe",
+      "condition": "new"
+    },
+    {
+      "name": "2027 Chevrolet Tahoe for sale near Surrey & Maple Ridge, BC 1GNS6SKD5VR117683 - Preston Chevrolet Buick GMC Cadillac.",
+      "vin": "1GNS6SKD5VR117683",
+      "url": "https://willyml1979-dotcom.github.io/preston-chevrolet-buick-gmc-cadillac-ltd-mirror/new/191800357c39.html",
+      "year": 2027,
+      "make": "Chevrolet",
+      "model": "Tahoe",
+      "condition": "new"
+    },
+    {
+      "name": "2027 Chevrolet Tahoe for sale near Surrey & Maple Ridge, BC 1GNS6RKD5VR114937 - Preston Chevrolet Buick GMC Cadillac.",
+      "vin": "1GNS6RKD5VR114937",
+      "url": "https://willyml1979-dotcom.github.io/preston-chevrolet-buick-gmc-cadillac-ltd-mirror/new/4b239c247357.html",
+      "year": 2027,
+      "make": "Chevrolet",
+      "model": "Tahoe",
+      "condition": "new"
+    },
+    {
+      "name": "2027 Chevrolet Traverse for sale near Surrey & Maple Ridge, BC 1GNEVJKS1VJ157976 - Preston Chevrolet Buick GMC Cadillac.",
+      "vin": "1GNEVJKS1VJ157976",
+      "url": "https://willyml1979-dotcom.github.io/preston-chevrolet-buick-gmc-cadillac-ltd-mirror/new/02009eca5338.html",
+      "year": 2027,
+      "make": "Chevrolet",
+      "model": "Traverse",
+      "condition": "new"
+    },
+    {
+      "name": "2027 Chevrolet Traverse for sale near Surrey & Maple Ridge, BC 1GNEVJKS5VJ144485 - Preston Chevrolet Buick GMC Cadillac.",
+      "vin": "1GNEVJKS5VJ144485",
+      "url": "https://willyml1979-dotcom.github.io/preston-chevrolet-buick-gmc-cadillac-ltd-mirror/new/b7eeea793674.html",
+      "year": 2027,
+      "make": "Chevrolet",
+      "model": "Traverse",
+      "condition": "new"
+    },
+    {
+      "name": "2027 GMC Sierra 1500 for sale near Surrey & Maple Ridge, BC 3GTUUKEM6VG112401 - Preston Chevrolet Buick GMC Cadillac.",
+      "vin": "3GTUUKEM6VG112401",
+      "url": "https://willyml1979-dotcom.github.io/preston-chevrolet-buick-gmc-cadillac-ltd-mirror/new/ecc385aaab60.html",
+      "year": 2027,
+      "make": "GMC",
+      "model": "Sierra 1500",
+      "condition": "new"
+    },
+    {
+      "name": "2027 GMC Terrain for sale near Surrey & Maple Ridge, BC 3GKALZEG1VL208957 - Preston Chevrolet Buick GMC Cadillac.",
+      "vin": "3GKALZEG1VL208957",
+      "url": "https://willyml1979-dotcom.github.io/preston-chevrolet-buick-gmc-cadillac-ltd-mirror/new/c0e6a9e9bd90.html",
+      "year": 2027,
+      "make": "GMC",
+      "model": "Terrain",
       "condition": "new"
     }
   ]
