@@ -1,16 +1,24 @@
 {
   "dealership": "Preston Chevrolet Buick Gmc Cadillac Ltd",
-  "generated_at": "2026-12-10T16:45:24",
-  "vehicle_count": 367,
+  "generated_at": "2026-12-10T19:01:54",
+  "vehicle_count": 365,
   "currency": "CAD",
   "note": "Index of vehicles published by AiOptics. Each vehicle links to its full detail page, which carries the complete structured data (odometer, trim, color, stock, etc.).",
   "vehicles": [
     {
-      "name": "Used2014BuickLaCrosseFWDBASE",
-      "vin": "1G4GA5G37EF263837",
-      "url": "https://willyml1979-dotcom.github.io/preston-chevrolet-buick-gmc-cadillac-ltd-mirror/used/63666ebbcc1d.html",
+      "name": "Used2017GMCCanyon4WD4WD Denali",
+      "vin": "1GTP6EE1XH1219727",
+      "url": "https://willyml1979-dotcom.github.io/preston-chevrolet-buick-gmc-cadillac-ltd-mirror/used/3624af7ffe72.html",
       "condition": "used",
-      "price": 9694.0,
+      "price": 18694.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "Used2017Mercedes-BenzGLCAWDGLC 300",
+      "vin": "WDC0G4KB9HF159037",
+      "url": "https://willyml1979-dotcom.github.io/preston-chevrolet-buick-gmc-cadillac-ltd-mirror/used/28fec2b749a8.html",
+      "condition": "used",
+      "price": 17694.0,
       "price_currency": "CAD"
     },
     {
@@ -26,7 +34,7 @@
       "vin": "WBS1J3C02L7H51283",
       "url": "https://willyml1979-dotcom.github.io/preston-chevrolet-buick-gmc-cadillac-ltd-mirror/used/9adb4d3ab4f0.html",
       "condition": "used",
-      "price": 90694.0,
+      "price": 89999.0,
       "price_currency": "CAD"
     },
     {
@@ -38,11 +46,11 @@
       "price_currency": "CAD"
     },
     {
-      "name": "Certified Used2022VolkswagenJettaFWDHighline",
-      "vin": "3VWGM7BU5NM031418",
-      "url": "https://willyml1979-dotcom.github.io/preston-chevrolet-buick-gmc-cadillac-ltd-mirror/used/646ab2d47c73.html",
+      "name": "Certified Used2022Ram15004WDTradesman",
+      "vin": "1C6RRFCG7NN471881",
+      "url": "https://willyml1979-dotcom.github.io/preston-chevrolet-buick-gmc-cadillac-ltd-mirror/used/6a88a5c97823.html",
       "condition": "used",
-      "price": 19693.0,
+      "price": 29694.0,
       "price_currency": "CAD"
     },
     {
@@ -54,49 +62,11 @@
       "price_currency": "CAD"
     },
     {
-      "name": "Certified Used2023GMCSierra 15004WDDenali",
-      "vin": "3GTUUGED8PG271632",
-      "url": "https://willyml1979-dotcom.github.io/preston-chevrolet-buick-gmc-cadillac-ltd-mirror/used/cabca56a60c8.html",
-      "condition": "used",
-      "price": 92332.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "Used2023GMCYukon4WDSLT",
-      "vin": "1GKS2BKT1PR331282",
-      "url": "https://willyml1979-dotcom.github.io/preston-chevrolet-buick-gmc-cadillac-ltd-mirror/used/d9ff72b391a1.html",
-      "condition": "used"
-    },
-    {
-      "name": "Certified Used2023TeslaModel YAWDLong Range",
-      "vin": "7SAYGDEE6PF611949",
-      "url": "https://willyml1979-dotcom.github.io/preston-chevrolet-buick-gmc-cadillac-ltd-mirror/used/b1e42db907f2.html",
-      "condition": "used",
-      "price": 40694.0,
-      "price_currency": "CAD"
-    },
-    {
       "name": "Certified Used2023VolkswagenTaosFWDComfortline",
       "vin": "3VVEX7B20PM375694",
       "url": "https://willyml1979-dotcom.github.io/preston-chevrolet-buick-gmc-cadillac-ltd-mirror/used/97a6effc1cee.html",
       "condition": "used",
       "price": 22562.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "Certified Used2024CadillacEscalade4WD4WD Luxury",
-      "vin": "1GYS4AKL0RR293556",
-      "url": "https://willyml1979-dotcom.github.io/preston-chevrolet-buick-gmc-cadillac-ltd-mirror/used/67f32ce00991.html",
-      "condition": "used",
-      "price": 90694.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "Certified Used2024ChevroletTraxFWD1RS",
-      "vin": "KL77LGE20RC033792",
-      "url": "https://willyml1979-dotcom.github.io/preston-chevrolet-buick-gmc-cadillac-ltd-mirror/used/72ad8ace86ac.html",
-      "condition": "used",
-      "price": 20694.0,
       "price_currency": "CAD"
     },
     {
@@ -108,11 +78,11 @@
       "price_currency": "CAD"
     },
     {
-      "name": "Certified Used2024FordF-1504WDLARIAT",
-      "vin": "1FTFW5L8XRFA66377",
-      "url": "https://willyml1979-dotcom.github.io/preston-chevrolet-buick-gmc-cadillac-ltd-mirror/used/cfd8797d8c45.html",
+      "name": "Certified Used2024ChevroletTraxFWDLS",
+      "vin": "KL77LFE25RC064675",
+      "url": "https://willyml1979-dotcom.github.io/preston-chevrolet-buick-gmc-cadillac-ltd-mirror/used/62e4be52a214.html",
       "condition": "used",
-      "price": 55694.0,
+      "price": 21694.0,
       "price_currency": "CAD"
     },
     {
@@ -121,14 +91,6 @@
       "url": "https://willyml1979-dotcom.github.io/preston-chevrolet-buick-gmc-cadillac-ltd-mirror/used/05b390b876ec.html",
       "condition": "used",
       "price": 86335.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "Certified Used2024NissanKicksFWDS",
-      "vin": "3N1CP5BVXRL547889",
-      "url": "https://willyml1979-dotcom.github.io/preston-chevrolet-buick-gmc-cadillac-ltd-mirror/used/b09f15d3b9dc.html",
-      "condition": "used",
-      "price": 19869.0,
       "price_currency": "CAD"
     },
     {
@@ -1508,91 +1470,58 @@
       "condition": "new"
     },
     {
-      "name": "2014 Subaru Forester for sale near Surrey & Maple Ridge, BC JF2SJCPC8EH435690 - Preston Chevrolet Buick GMC Cadillac.",
-      "vin": "JF2SJCPC8EH435690",
-      "url": "https://willyml1979-dotcom.github.io/preston-chevrolet-buick-gmc-cadillac-ltd-mirror/used/8f788ae74f01.html",
-      "year": 2014,
-      "make": "Subaru",
-      "model": "Forester",
+      "name": "2009 Pontiac G3 Wave for sale near Surrey & Maple Ridge, BC 3G2TX55E49L127705 - Preston Chevrolet Buick GMC Cadillac.",
+      "vin": "3G2TX55E49L127705",
+      "url": "https://willyml1979-dotcom.github.io/preston-chevrolet-buick-gmc-cadillac-ltd-mirror/used/37c500e39d2d.html",
+      "year": 2009,
+      "make": "Pontiac",
+      "model": "G3 Wave for sale near Surrey & Maple Ridge, BC 3G2TX55E49L127705 - Preston Chevrolet Buick GMC Cadillac.",
       "condition": "used",
-      "price": 12694.0,
+      "price": 9694.0,
       "price_currency": "CAD"
     },
     {
-      "name": "2015 Cadillac SRX for sale near Surrey & Maple Ridge, BC 3GYFNAE39FS604307 - Preston Chevrolet Buick GMC Cadillac.",
-      "vin": "3GYFNAE39FS604307",
-      "url": "https://willyml1979-dotcom.github.io/preston-chevrolet-buick-gmc-cadillac-ltd-mirror/used/aaaaf9866606.html",
+      "name": "2015 Ram 1500 for sale near Surrey & Maple Ridge, BC 1C6RR7UT2FS518996 - Preston Chevrolet Buick GMC Cadillac.",
+      "vin": "1C6RR7UT2FS518996",
+      "url": "https://willyml1979-dotcom.github.io/preston-chevrolet-buick-gmc-cadillac-ltd-mirror/used/7f0e8a5b612d.html",
       "year": 2015,
-      "make": "Cadillac",
-      "model": "SRX for sale near Surrey & Maple Ridge, BC 3GYFNAE39FS604307 - Preston Chevrolet Buick GMC Cadillac.",
-      "condition": "used",
-      "price": 13694.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "2015 Chevrolet Silverado 1500 for sale near Surrey & Maple Ridge, BC 3GCUKREC7FG169911 - Preston Chevrolet Buick GMC Cadillac.",
-      "vin": "3GCUKREC7FG169911",
-      "url": "https://willyml1979-dotcom.github.io/preston-chevrolet-buick-gmc-cadillac-ltd-mirror/used/416754ca6b41.html",
-      "year": 2015,
-      "make": "Chevrolet",
-      "model": "Silverado 1500",
-      "condition": "used",
-      "price": 22572.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "2015 Volvo V60 for sale near Surrey & Maple Ridge, BC YV1612SL2F1263338 - Preston Chevrolet Buick GMC Cadillac.",
-      "vin": "YV1612SL2F1263338",
-      "url": "https://willyml1979-dotcom.github.io/preston-chevrolet-buick-gmc-cadillac-ltd-mirror/used/16fbd53c7e73.html",
-      "year": 2015,
-      "make": "Volvo",
-      "model": "V60",
-      "condition": "used",
-      "price": 11694.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "2017 Chevrolet Silverado 1500 for sale near Surrey & Maple Ridge, BC 3GCUKREH4HG287641 - Preston Chevrolet Buick GMC Cadillac.",
-      "vin": "3GCUKREH4HG287641",
-      "url": "https://willyml1979-dotcom.github.io/preston-chevrolet-buick-gmc-cadillac-ltd-mirror/used/381fecdd2abd.html",
-      "year": 2017,
-      "make": "Chevrolet",
-      "model": "Silverado 1500",
+      "make": "Ram",
+      "model": "1500",
       "condition": "used",
       "price": 20694.0,
       "price_currency": "CAD"
     },
     {
-      "name": "2017 GMC Yukon XL for sale near Surrey & Maple Ridge, BC 1GKS2HKJ8HR406000 - Preston Chevrolet Buick GMC Cadillac.",
-      "vin": "1GKS2HKJ8HR406000",
-      "url": "https://willyml1979-dotcom.github.io/preston-chevrolet-buick-gmc-cadillac-ltd-mirror/used/22c4ca700261.html",
-      "year": 2017,
-      "make": "GMC",
-      "model": "Yukon XL",
+      "name": "2016 Volkswagen Jetta Sedan for sale near Surrey & Maple Ridge, BC 3VW267AJ9GM375445 - Preston Chevrolet Buick GMC Cadillac.",
+      "vin": "3VW267AJ9GM375445",
+      "url": "https://willyml1979-dotcom.github.io/preston-chevrolet-buick-gmc-cadillac-ltd-mirror/used/710971109e71.html",
+      "year": 2016,
+      "make": "Volkswagen",
+      "model": "Jetta",
       "condition": "used",
-      "price": 30694.0,
+      "price": 14694.0,
       "price_currency": "CAD"
     },
     {
-      "name": "2017 Jeep Wrangler Unlimited for sale near Surrey & Maple Ridge, BC 1C4BJWFG9HL534573 - Preston Chevrolet Buick GMC Cadillac.",
-      "vin": "1C4BJWFG9HL534573",
-      "url": "https://willyml1979-dotcom.github.io/preston-chevrolet-buick-gmc-cadillac-ltd-mirror/used/941e2f30e92c.html",
+      "name": "2017 Dodge Charger for sale near Surrey & Maple Ridge, BC 2C3CDXHG9HH656835 - Preston Chevrolet Buick GMC Cadillac.",
+      "vin": "2C3CDXHG9HH656835",
+      "url": "https://willyml1979-dotcom.github.io/preston-chevrolet-buick-gmc-cadillac-ltd-mirror/used/ba4474a22758.html",
       "year": 2017,
-      "make": "Jeep",
-      "model": "Wrangler Unlimited for sale near Surrey & Maple Ridge, BC 1C4BJWFG9HL534573 - Preston Chevrolet Buick GMC Cadillac.",
+      "make": "Dodge",
+      "model": "Charger",
       "condition": "used",
-      "price": 28694.0,
+      "price": 16694.0,
       "price_currency": "CAD"
     },
     {
-      "name": "2017 Nissan LEAF for sale near Surrey & Maple Ridge, BC 1N4BZ0CP6HC311424 - Preston Chevrolet Buick GMC Cadillac.",
-      "vin": "1N4BZ0CP6HC311424",
-      "url": "https://willyml1979-dotcom.github.io/preston-chevrolet-buick-gmc-cadillac-ltd-mirror/used/f32a7f508c12.html",
+      "name": "2017 Hyundai Santa Fe Sport for sale near Surrey & Maple Ridge, BC 5XYZUDLA0HG460837 - Preston Chevrolet Buick GMC Cadillac.",
+      "vin": "5XYZUDLA0HG460837",
+      "url": "https://willyml1979-dotcom.github.io/preston-chevrolet-buick-gmc-cadillac-ltd-mirror/used/14fa255133c7.html",
       "year": 2017,
-      "make": "Nissan",
-      "model": "Leaf",
+      "make": "Hyundai",
+      "model": "Santa Fe",
       "condition": "used",
-      "price": 11694.0,
+      "price": 14694.0,
       "price_currency": "CAD"
     },
     {
@@ -1604,6 +1533,17 @@
       "model": "A3 Sportback e-tron for sale near Surrey & Maple Ridge, BC WAUUPBFF2JA106480 - Preston Chevrolet Buick GMC Cadillac.",
       "condition": "used",
       "price": 15694.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2018 Chevrolet Silverado 3500HD for sale near Surrey & Maple Ridge, BC 1GC4K1EY0JF283661 - Preston Chevrolet Buick GMC Cadillac.",
+      "vin": "1GC4K1EY0JF283661",
+      "url": "https://willyml1979-dotcom.github.io/preston-chevrolet-buick-gmc-cadillac-ltd-mirror/used/cfefa94120d8.html",
+      "year": 2018,
+      "make": "Chevrolet",
+      "model": "Silverado 3500HD",
+      "condition": "used",
+      "price": 58694.0,
       "price_currency": "CAD"
     },
     {
@@ -1640,17 +1580,6 @@
       "price_currency": "CAD"
     },
     {
-      "name": "2019 Volkswagen Atlas for sale near Surrey & Maple Ridge, BC 1V2NR2CA5KC592023 - Preston Chevrolet Buick GMC Cadillac.",
-      "vin": "1V2NR2CA5KC592023",
-      "url": "https://willyml1979-dotcom.github.io/preston-chevrolet-buick-gmc-cadillac-ltd-mirror/used/5f4864320148.html",
-      "year": 2019,
-      "make": "Volkswagen",
-      "model": "Atlas",
-      "condition": "used",
-      "price": 28694.0,
-      "price_currency": "CAD"
-    },
-    {
       "name": "2020 Acura RDX for sale near Surrey & Maple Ridge, BC 5J8TC2H74LL802301 - Preston Chevrolet Buick GMC Cadillac.",
       "vin": "5J8TC2H74LL802301",
       "url": "https://willyml1979-dotcom.github.io/preston-chevrolet-buick-gmc-cadillac-ltd-mirror/used/297172c2fdb3.html",
@@ -1662,6 +1591,28 @@
       "price_currency": "CAD"
     },
     {
+      "name": "2020 Chevrolet Equinox for sale near Surrey & Maple Ridge, BC 2GNAXVEX9L6234871 - Preston Chevrolet Buick GMC Cadillac.",
+      "vin": "2GNAXVEX9L6234871",
+      "url": "https://willyml1979-dotcom.github.io/preston-chevrolet-buick-gmc-cadillac-ltd-mirror/used/8e2d7f619e04.html",
+      "year": 2020,
+      "make": "Chevrolet",
+      "model": "Equinox",
+      "condition": "used",
+      "price": 14694.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2020 Hyundai Palisade for sale near Surrey & Maple Ridge, BC KM8R5DHE4LU123678 - Preston Chevrolet Buick GMC Cadillac.",
+      "vin": "KM8R5DHE4LU123678",
+      "url": "https://willyml1979-dotcom.github.io/preston-chevrolet-buick-gmc-cadillac-ltd-mirror/used/2fb45e038615.html",
+      "year": 2020,
+      "make": "Hyundai",
+      "model": "Palisade",
+      "condition": "used",
+      "price": 30694.0,
+      "price_currency": "CAD"
+    },
+    {
       "name": "2020 Jeep Cherokee for sale near Surrey & Maple Ridge, BC 1C4PJMBX4LD517845 - Preston Chevrolet Buick GMC Cadillac.",
       "vin": "1C4PJMBX4LD517845",
       "url": "https://willyml1979-dotcom.github.io/preston-chevrolet-buick-gmc-cadillac-ltd-mirror/used/e92d43f0d9e1.html",
@@ -1670,6 +1621,17 @@
       "model": "Cherokee",
       "condition": "used",
       "price": 20694.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2020 Kia Sorento for sale near Surrey & Maple Ridge, BC 5XYPKDA58LG641812 - Preston Chevrolet Buick GMC Cadillac.",
+      "vin": "5XYPKDA58LG641812",
+      "url": "https://willyml1979-dotcom.github.io/preston-chevrolet-buick-gmc-cadillac-ltd-mirror/used/cd304030c4c0.html",
+      "year": 2020,
+      "make": "Kia",
+      "model": "Sorento",
+      "condition": "used",
+      "price": 17694.0,
       "price_currency": "CAD"
     },
     {
@@ -1695,6 +1657,28 @@
       "price_currency": "CAD"
     },
     {
+      "name": "2021 Ford Expedition for sale near Surrey & Maple Ridge, BC 1FMJK1MT2MEA75165 - Preston Chevrolet Buick GMC Cadillac.",
+      "vin": "1FMJK1MT2MEA75165",
+      "url": "https://willyml1979-dotcom.github.io/preston-chevrolet-buick-gmc-cadillac-ltd-mirror/used/8ee14857b503.html",
+      "year": 2021,
+      "make": "Ford",
+      "model": "Expedition",
+      "condition": "used",
+      "price": 50694.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2021 Jeep Cherokee for sale near Surrey & Maple Ridge, BC 1C4PJMBXXMD113918 - Preston Chevrolet Buick GMC Cadillac.",
+      "vin": "1C4PJMBXXMD113918",
+      "url": "https://willyml1979-dotcom.github.io/preston-chevrolet-buick-gmc-cadillac-ltd-mirror/used/4c753a22c9f0.html",
+      "year": 2021,
+      "make": "Jeep",
+      "model": "Cherokee",
+      "condition": "used",
+      "price": 24694.0,
+      "price_currency": "CAD"
+    },
+    {
       "name": "2021 Jeep Wrangler for sale near Surrey & Maple Ridge, BC 1C4HJXFN0MW740579 - Preston Chevrolet Buick GMC Cadillac.",
       "vin": "1C4HJXFN0MW740579",
       "url": "https://willyml1979-dotcom.github.io/preston-chevrolet-buick-gmc-cadillac-ltd-mirror/used/da666f533a70.html",
@@ -1706,6 +1690,15 @@
       "price_currency": "CAD"
     },
     {
+      "name": "2021 Kia Niro EV for sale near Surrey & Maple Ridge, BC KNDCE3LG9M5104696 - Preston Chevrolet Buick GMC Cadillac.",
+      "vin": "KNDCE3LG9M5104696",
+      "url": "https://willyml1979-dotcom.github.io/preston-chevrolet-buick-gmc-cadillac-ltd-mirror/used/e2519be5351d.html",
+      "year": 2021,
+      "make": "Kia",
+      "model": "Niro EV",
+      "condition": "used"
+    },
+    {
       "name": "2021 Lexus RX for sale near Surrey & Maple Ridge, BC 2T2JGMDA9MC069223 - Preston Chevrolet Buick GMC Cadillac.",
       "vin": "2T2JGMDA9MC069223",
       "url": "https://willyml1979-dotcom.github.io/preston-chevrolet-buick-gmc-cadillac-ltd-mirror/used/b7c3ac4c8bcb.html",
@@ -1714,17 +1707,6 @@
       "model": "RX",
       "condition": "used",
       "price": 47999.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "2021 Mazda CX-30 for sale near Surrey & Maple Ridge, BC 3MVDMBDY3MM229386 - Preston Chevrolet Buick GMC Cadillac.",
-      "vin": "3MVDMBDY3MM229386",
-      "url": "https://willyml1979-dotcom.github.io/preston-chevrolet-buick-gmc-cadillac-ltd-mirror/used/a6137f3367ca.html",
-      "year": 2021,
-      "make": "Mazda",
-      "model": "CX-30",
-      "condition": "used",
-      "price": 25696.0,
       "price_currency": "CAD"
     },
     {
@@ -1746,51 +1728,7 @@
       "make": "Chevrolet",
       "model": "Colorado",
       "condition": "used",
-      "price": 30694.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "2022 Chevrolet Silverado 3500HD for sale near Surrey & Maple Ridge, BC 2GC4YTEY6N1213167 - Preston Chevrolet Buick GMC Cadillac.",
-      "vin": "2GC4YTEY6N1213167",
-      "url": "https://willyml1979-dotcom.github.io/preston-chevrolet-buick-gmc-cadillac-ltd-mirror/used/28c142e69372.html",
-      "year": 2022,
-      "make": "Chevrolet",
-      "model": "Silverado 3500HD",
-      "condition": "used",
-      "price": 65284.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "2022 Ford F-150 for sale near Surrey & Maple Ridge, BC 1FTEW1EB0NKD12092 - Preston Chevrolet Buick GMC Cadillac.",
-      "vin": "1FTEW1EB0NKD12092",
-      "url": "https://willyml1979-dotcom.github.io/preston-chevrolet-buick-gmc-cadillac-ltd-mirror/used/85be41c08f16.html",
-      "year": 2022,
-      "make": "Ford",
-      "model": "F-150",
-      "condition": "used",
-      "price": 36441.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "2022 Ford Super Duty F-350 SRW for sale near Surrey & Maple Ridge, BC 1FT8W3BT5NEE54345 - Preston Chevrolet Buick GMC Cadillac.",
-      "vin": "1FT8W3BT5NEE54345",
-      "url": "https://willyml1979-dotcom.github.io/preston-chevrolet-buick-gmc-cadillac-ltd-mirror/used/eabf70cb13f1.html",
-      "year": 2022,
-      "make": "Ford",
-      "model": "Super Duty F-350 SRW for sale near Surrey & Maple Ridge, BC 1FT8W3BT5NEE54345 - Preston Chevrolet Buick GMC Cadillac.",
-      "condition": "used",
-      "price": 70532.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "2022 Jeep Compass for sale near Surrey & Maple Ridge, BC 3C4NJDCB3NT188711 - Preston Chevrolet Buick GMC Cadillac.",
-      "vin": "3C4NJDCB3NT188711",
-      "url": "https://willyml1979-dotcom.github.io/preston-chevrolet-buick-gmc-cadillac-ltd-mirror/used/4eb33dc9c557.html",
-      "year": 2022,
-      "make": "Jeep",
-      "model": "Compass",
-      "condition": "used",
-      "price": 26694.0,
+      "price": 29462.0,
       "price_currency": "CAD"
     },
     {
@@ -1812,7 +1750,18 @@
       "make": "Ram",
       "model": "1500 Classic",
       "condition": "used",
-      "price": 37694.0,
+      "price": 35400.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2022 Tesla Model 3 for sale near Surrey & Maple Ridge, BC 5YJ3E1EA2NF250371 - Preston Chevrolet Buick GMC Cadillac.",
+      "vin": "5YJ3E1EA2NF250371",
+      "url": "https://willyml1979-dotcom.github.io/preston-chevrolet-buick-gmc-cadillac-ltd-mirror/used/716b08379f74.html",
+      "year": 2022,
+      "make": "Tesla",
+      "model": "Model 3",
+      "condition": "used",
+      "price": 30694.0,
       "price_currency": "CAD"
     },
     {
@@ -1827,14 +1776,14 @@
       "price_currency": "CAD"
     },
     {
-      "name": "2023 Cadillac CT5-V for sale near Surrey & Maple Ridge, BC 1G6DY5R62P0860414 - Preston Chevrolet Buick GMC Cadillac.",
-      "vin": "1G6DY5R62P0860414",
-      "url": "https://willyml1979-dotcom.github.io/preston-chevrolet-buick-gmc-cadillac-ltd-mirror/used/9e51a67be6b2.html",
+      "name": "2023 Cadillac Escalade for sale near Surrey & Maple Ridge, BC 1GYS4FKL1PR134166 - Preston Chevrolet Buick GMC Cadillac.",
+      "vin": "1GYS4FKL1PR134166",
+      "url": "https://willyml1979-dotcom.github.io/preston-chevrolet-buick-gmc-cadillac-ltd-mirror/used/7b82cea0bbe6.html",
       "year": 2023,
       "make": "Cadillac",
-      "model": "CT5",
+      "model": "Escalade",
       "condition": "used",
-      "price": 120694.0,
+      "price": 92694.0,
       "price_currency": "CAD"
     },
     {
@@ -1845,7 +1794,29 @@
       "make": "Cadillac",
       "model": "Escalade",
       "condition": "used",
-      "price": 116694.0,
+      "price": 114694.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2023 Cadillac Escalade ESV for sale near Surrey & Maple Ridge, BC 1GYS4PKT6PR450653 - Preston Chevrolet Buick GMC Cadillac.",
+      "vin": "1GYS4PKT6PR450653",
+      "url": "https://willyml1979-dotcom.github.io/preston-chevrolet-buick-gmc-cadillac-ltd-mirror/used/4f6705a49b20.html",
+      "year": 2023,
+      "make": "Cadillac",
+      "model": "Escalade",
+      "condition": "used",
+      "price": 100694.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2023 Cadillac Escalade ESV for sale near Surrey & Maple Ridge, BC 1GYS4RKL5PR448470 - Preston Chevrolet Buick GMC Cadillac.",
+      "vin": "1GYS4RKL5PR448470",
+      "url": "https://willyml1979-dotcom.github.io/preston-chevrolet-buick-gmc-cadillac-ltd-mirror/used/aab04954dcb7.html",
+      "year": 2023,
+      "make": "Cadillac",
+      "model": "Escalade",
+      "condition": "used",
+      "price": 113694.0,
       "price_currency": "CAD"
     },
     {
@@ -1882,6 +1853,28 @@
       "price_currency": "CAD"
     },
     {
+      "name": "2023 GMC Sierra 1500 for sale near Surrey & Maple Ridge, BC 1GTRUAED5PZ263166 - Preston Chevrolet Buick GMC Cadillac.",
+      "vin": "1GTRUAED5PZ263166",
+      "url": "https://willyml1979-dotcom.github.io/preston-chevrolet-buick-gmc-cadillac-ltd-mirror/used/6eb0caaa05a7.html",
+      "year": 2023,
+      "make": "GMC",
+      "model": "Sierra 1500",
+      "condition": "used",
+      "price": 30694.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2023 GMC Sierra 3500HD for sale near Surrey & Maple Ridge, BC 1GT49VEY4PF156102 - Preston Chevrolet Buick GMC Cadillac.",
+      "vin": "1GT49VEY4PF156102",
+      "url": "https://willyml1979-dotcom.github.io/preston-chevrolet-buick-gmc-cadillac-ltd-mirror/used/4bb21d1c0b8d.html",
+      "year": 2023,
+      "make": "GMC",
+      "model": "Sierra 3500HD",
+      "condition": "used",
+      "price": 70694.0,
+      "price_currency": "CAD"
+    },
+    {
       "name": "2023 GMC Yukon for sale near Surrey & Maple Ridge, BC 1GKS2BKT9PR244164 - Preston Chevrolet Buick GMC Cadillac.",
       "vin": "1GKS2BKT9PR244164",
       "url": "https://willyml1979-dotcom.github.io/preston-chevrolet-buick-gmc-cadillac-ltd-mirror/used/26a60b85cb1a.html",
@@ -1890,6 +1883,17 @@
       "model": "Yukon",
       "condition": "used",
       "price": 66694.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2023 Kia Niro EV for sale near Surrey & Maple Ridge, BC KNDCT3L11P5061526 - Preston Chevrolet Buick GMC Cadillac.",
+      "vin": "KNDCT3L11P5061526",
+      "url": "https://willyml1979-dotcom.github.io/preston-chevrolet-buick-gmc-cadillac-ltd-mirror/used/79c39160aaa8.html",
+      "year": 2023,
+      "make": "Kia",
+      "model": "Niro EV",
+      "condition": "used",
+      "price": 30694.0,
       "price_currency": "CAD"
     },
     {
@@ -1904,14 +1908,14 @@
       "price_currency": "CAD"
     },
     {
-      "name": "2023 Volvo XC90 for sale near Surrey & Maple Ridge, BC YV4062PX6P1973415 - Preston Chevrolet Buick GMC Cadillac.",
-      "vin": "YV4062PX6P1973415",
-      "url": "https://willyml1979-dotcom.github.io/preston-chevrolet-buick-gmc-cadillac-ltd-mirror/used/c3213e0040cd.html",
-      "year": 2023,
-      "make": "Volvo",
-      "model": "XC90",
+      "name": "2024 Acura Integra for sale near Surrey & Maple Ridge, BC 19UDE4H67RA800273 - Preston Chevrolet Buick GMC Cadillac.",
+      "vin": "19UDE4H67RA800273",
+      "url": "https://willyml1979-dotcom.github.io/preston-chevrolet-buick-gmc-cadillac-ltd-mirror/used/a0cb00711e78.html",
+      "year": 2024,
+      "make": "Acura",
+      "model": "Integra",
       "condition": "used",
-      "price": 46999.0,
+      "price": 37694.0,
       "price_currency": "CAD"
     },
     {
@@ -1937,36 +1941,14 @@
       "price_currency": "CAD"
     },
     {
-      "name": "2024 Cadillac LYRIQ for sale near Surrey & Maple Ridge, BC 1GYKPMRK4RZ113761 - Preston Chevrolet Buick GMC Cadillac.",
-      "vin": "1GYKPMRK4RZ113761",
-      "url": "https://willyml1979-dotcom.github.io/preston-chevrolet-buick-gmc-cadillac-ltd-mirror/used/5c66a6178da0.html",
-      "year": 2024,
-      "make": "Cadillac",
-      "model": "Lyriq",
-      "condition": "used",
-      "price": 45696.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "2024 Cadillac XT4 for sale near Surrey & Maple Ridge, BC 1GYFZFR45RF124214 - Preston Chevrolet Buick GMC Cadillac.",
-      "vin": "1GYFZFR45RF124214",
-      "url": "https://willyml1979-dotcom.github.io/preston-chevrolet-buick-gmc-cadillac-ltd-mirror/used/649461c9b9d8.html",
+      "name": "2024 Cadillac XT4 for sale near Surrey & Maple Ridge, BC 1GYFZFR48RF124496 - Preston Chevrolet Buick GMC Cadillac.",
+      "vin": "1GYFZFR48RF124496",
+      "url": "https://willyml1979-dotcom.github.io/preston-chevrolet-buick-gmc-cadillac-ltd-mirror/used/888d4b9f1ed3.html",
       "year": 2024,
       "make": "Cadillac",
       "model": "XT4",
       "condition": "used",
-      "price": 45694.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "2024 Chevrolet Malibu for sale near Surrey & Maple Ridge, BC 1G1ZD5ST3RF239125 - Preston Chevrolet Buick GMC Cadillac.",
-      "vin": "1G1ZD5ST3RF239125",
-      "url": "https://willyml1979-dotcom.github.io/preston-chevrolet-buick-gmc-cadillac-ltd-mirror/used/18171324ab78.html",
-      "year": 2024,
-      "make": "Chevrolet",
-      "model": "Malibu",
-      "condition": "used",
-      "price": 21535.0,
+      "price": 43694.0,
       "price_currency": "CAD"
     },
     {
@@ -1981,28 +1963,6 @@
       "price_currency": "CAD"
     },
     {
-      "name": "2024 Chevrolet Trax for sale near Surrey & Maple Ridge, BC KL77LGE23RC112583 - Preston Chevrolet Buick GMC Cadillac.",
-      "vin": "KL77LGE23RC112583",
-      "url": "https://willyml1979-dotcom.github.io/preston-chevrolet-buick-gmc-cadillac-ltd-mirror/used/4920e96cc2c4.html",
-      "year": 2024,
-      "make": "Chevrolet",
-      "model": "Trax",
-      "condition": "used",
-      "price": 22694.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "2024 Chevrolet Trax for sale near Surrey & Maple Ridge, BC KL77LGE25RC139722 - Preston Chevrolet Buick GMC Cadillac.",
-      "vin": "KL77LGE25RC139722",
-      "url": "https://willyml1979-dotcom.github.io/preston-chevrolet-buick-gmc-cadillac-ltd-mirror/used/c67feaac6e13.html",
-      "year": 2024,
-      "make": "Chevrolet",
-      "model": "Trax",
-      "condition": "used",
-      "price": 20694.0,
-      "price_currency": "CAD"
-    },
-    {
       "name": "2024 Chevrolet Trax for sale near Surrey & Maple Ridge, BC KL77LJE20RC090099 - Preston Chevrolet Buick GMC Cadillac.",
       "vin": "KL77LJE20RC090099",
       "url": "https://willyml1979-dotcom.github.io/preston-chevrolet-buick-gmc-cadillac-ltd-mirror/used/b813b14518b2.html",
@@ -2011,6 +1971,39 @@
       "model": "Trax",
       "condition": "used",
       "price": 25694.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2024 Chevrolet Trax for sale near Surrey & Maple Ridge, BC KL77LFE25RC041378 - Preston Chevrolet Buick GMC Cadillac.",
+      "vin": "KL77LFE25RC041378",
+      "url": "https://willyml1979-dotcom.github.io/preston-chevrolet-buick-gmc-cadillac-ltd-mirror/used/32b9760eaae5.html",
+      "year": 2024,
+      "make": "Chevrolet",
+      "model": "Trax",
+      "condition": "used",
+      "price": 20694.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2024 Chevrolet Trax for sale near Surrey & Maple Ridge, BC KL77LHE26RC059383 - Preston Chevrolet Buick GMC Cadillac.",
+      "vin": "KL77LHE26RC059383",
+      "url": "https://willyml1979-dotcom.github.io/preston-chevrolet-buick-gmc-cadillac-ltd-mirror/used/3d06c9dfc38a.html",
+      "year": 2024,
+      "make": "Chevrolet",
+      "model": "Trax",
+      "condition": "used",
+      "price": 21694.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2024 Chevrolet Trax for sale near Surrey & Maple Ridge, BC KL77LHE2XRC044482 - Preston Chevrolet Buick GMC Cadillac.",
+      "vin": "KL77LHE2XRC044482",
+      "url": "https://willyml1979-dotcom.github.io/preston-chevrolet-buick-gmc-cadillac-ltd-mirror/used/0cfd7952fdf0.html",
+      "year": 2024,
+      "make": "Chevrolet",
+      "model": "Trax",
+      "condition": "used",
+      "price": 22117.0,
       "price_currency": "CAD"
     },
     {
@@ -2025,6 +2018,17 @@
       "price_currency": "CAD"
     },
     {
+      "name": "2024 Ford F-150 for sale near Surrey & Maple Ridge, BC 1FTFW5L8XRFA66377 - Preston Chevrolet Buick GMC Cadillac.",
+      "vin": "1FTFW5L8XRFA66377",
+      "url": "https://willyml1979-dotcom.github.io/preston-chevrolet-buick-gmc-cadillac-ltd-mirror/used/cfd8797d8c45.html",
+      "year": 2024,
+      "make": "Ford",
+      "model": "F-150",
+      "condition": "used",
+      "price": 54199.0,
+      "price_currency": "CAD"
+    },
+    {
       "name": "2024 GMC Acadia for sale near Surrey & Maple Ridge, BC 1GKENRKS3RJ248295 - Preston Chevrolet Buick GMC Cadillac.",
       "vin": "1GKENRKS3RJ248295",
       "url": "https://willyml1979-dotcom.github.io/preston-chevrolet-buick-gmc-cadillac-ltd-mirror/used/c5b5a49d8b60.html",
@@ -2033,17 +2037,6 @@
       "model": "Acadia",
       "condition": "used",
       "price": 57694.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "2024 Hyundai Kona for sale near Surrey & Maple Ridge, BC KM8HBCAB7RU166287 - Preston Chevrolet Buick GMC Cadillac.",
-      "vin": "KM8HBCAB7RU166287",
-      "url": "https://willyml1979-dotcom.github.io/preston-chevrolet-buick-gmc-cadillac-ltd-mirror/used/8f8e07253b46.html",
-      "year": 2024,
-      "make": "Hyundai",
-      "model": "Kona",
-      "condition": "used",
-      "price": 24074.0,
       "price_currency": "CAD"
     },
     {
@@ -2058,28 +2051,6 @@
       "price_currency": "CAD"
     },
     {
-      "name": "2024 Tesla Model Y for sale near Surrey & Maple Ridge, BC 7SAYGDED3RF016583 - Preston Chevrolet Buick GMC Cadillac.",
-      "vin": "7SAYGDED3RF016583",
-      "url": "https://willyml1979-dotcom.github.io/preston-chevrolet-buick-gmc-cadillac-ltd-mirror/used/e5c5309fbb5e.html",
-      "year": 2024,
-      "make": "Tesla",
-      "model": "Model Y",
-      "condition": "used",
-      "price": 39694.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "2024 Toyota RAV4 for sale near Surrey & Maple Ridge, BC 2T35WRFV5RW245607 - Preston Chevrolet Buick GMC Cadillac.",
-      "vin": "2T35WRFV5RW245607",
-      "url": "https://willyml1979-dotcom.github.io/preston-chevrolet-buick-gmc-cadillac-ltd-mirror/used/3222123f7774.html",
-      "year": 2024,
-      "make": "Toyota",
-      "model": "RAV4",
-      "condition": "used",
-      "price": 38694.0,
-      "price_currency": "CAD"
-    },
-    {
       "name": "2024 Toyota Tundra for sale near Surrey & Maple Ridge, BC 5TFLA5DB9RX177153 - Preston Chevrolet Buick GMC Cadillac.",
       "vin": "5TFLA5DB9RX177153",
       "url": "https://willyml1979-dotcom.github.io/preston-chevrolet-buick-gmc-cadillac-ltd-mirror/used/457c01fb2330.html",
@@ -2091,14 +2062,14 @@
       "price_currency": "CAD"
     },
     {
-      "name": "2025 Cadillac CT4-V for sale near Surrey & Maple Ridge, BC 1G6DH5RL0S0102411 - Preston Chevrolet Buick GMC Cadillac.",
-      "vin": "1G6DH5RL0S0102411",
-      "url": "https://willyml1979-dotcom.github.io/preston-chevrolet-buick-gmc-cadillac-ltd-mirror/used/e3c15cfeb665.html",
+      "name": "2025 Cadillac LYRIQ for sale near Surrey & Maple Ridge, BC 1GYKPURL1SZ319067 - Preston Chevrolet Buick GMC Cadillac.",
+      "vin": "1GYKPURL1SZ319067",
+      "url": "https://willyml1979-dotcom.github.io/preston-chevrolet-buick-gmc-cadillac-ltd-mirror/used/aebf52f73d9b.html",
       "year": 2025,
       "make": "Cadillac",
-      "model": "CT4",
+      "model": "Lyriq",
       "condition": "used",
-      "price": 54696.0,
+      "price": 63694.0,
       "price_currency": "CAD"
     },
     {
@@ -2124,14 +2095,14 @@
       "price_currency": "CAD"
     },
     {
-      "name": "2025 GMC Canyon for sale near Surrey & Maple Ridge, BC 1GTP2DEK1S1234851 - Preston Chevrolet Buick GMC Cadillac.",
-      "vin": "1GTP2DEK1S1234851",
-      "url": "https://willyml1979-dotcom.github.io/preston-chevrolet-buick-gmc-cadillac-ltd-mirror/used/9ba40106149a.html",
+      "name": "2025 GMC Canyon for sale near Surrey & Maple Ridge, BC 1GTP2FEKXS1189744 - Preston Chevrolet Buick GMC Cadillac.",
+      "vin": "1GTP2FEKXS1189744",
+      "url": "https://willyml1979-dotcom.github.io/preston-chevrolet-buick-gmc-cadillac-ltd-mirror/used/cf206bd69899.html",
       "year": 2025,
       "make": "GMC",
       "model": "Canyon",
       "condition": "used",
-      "price": 55694.0,
+      "price": 57999.0,
       "price_currency": "CAD"
     },
     {
@@ -2179,17 +2150,6 @@
       "price_currency": "CAD"
     },
     {
-      "name": "2025 MINI 3 Door for sale near Surrey & Maple Ridge, BC WMW33GD02S2X55985 - Preston Chevrolet Buick GMC Cadillac.",
-      "vin": "WMW33GD02S2X55985",
-      "url": "https://willyml1979-dotcom.github.io/preston-chevrolet-buick-gmc-cadillac-ltd-mirror/used/e628ecdbf90d.html",
-      "year": 2025,
-      "make": "MINI",
-      "model": "3 Door for sale near Surrey & Maple Ridge, BC WMW33GD02S2X55985 - Preston Chevrolet Buick GMC Cadillac.",
-      "condition": "used",
-      "price": 43095.0,
-      "price_currency": "CAD"
-    },
-    {
       "name": "2025 Mazda CX-90 MHEV for sale near Surrey & Maple Ridge, BC JM3KKEHC0S1239244 - Preston Chevrolet Buick GMC Cadillac.",
       "vin": "JM3KKEHC0S1239244",
       "url": "https://willyml1979-dotcom.github.io/preston-chevrolet-buick-gmc-cadillac-ltd-mirror/used/13cd9472c49d.html",
@@ -2234,6 +2194,17 @@
       "price_currency": "CAD"
     },
     {
+      "name": "2025 Toyota RAV4 for sale near Surrey & Maple Ridge, BC 2T3R1RFV4SW544981 - Preston Chevrolet Buick GMC Cadillac.",
+      "vin": "2T3R1RFV4SW544981",
+      "url": "https://willyml1979-dotcom.github.io/preston-chevrolet-buick-gmc-cadillac-ltd-mirror/used/b5a8629c684b.html",
+      "year": 2025,
+      "make": "Toyota",
+      "model": "RAV4",
+      "condition": "used",
+      "price": 40694.0,
+      "price_currency": "CAD"
+    },
+    {
       "name": "2025 Volvo XC40 for sale near Surrey & Maple Ridge, BC YV4L12UM5S2455305 - Preston Chevrolet Buick GMC Cadillac.",
       "vin": "YV4L12UM5S2455305",
       "url": "https://willyml1979-dotcom.github.io/preston-chevrolet-buick-gmc-cadillac-ltd-mirror/used/5d8e0f33e4d7.html",
@@ -2254,14 +2225,14 @@
       "condition": "new"
     },
     {
-      "name": "2026 Cadillac CT5 for sale near Surrey & Maple Ridge, BC 1G6DU5RK4T0101654 - Preston Chevrolet Buick GMC Cadillac.",
-      "vin": "1G6DU5RK4T0101654",
-      "url": "https://willyml1979-dotcom.github.io/preston-chevrolet-buick-gmc-cadillac-ltd-mirror/used/66a3bf4d1399.html",
+      "name": "2026 Cadillac CT5 for sale near Surrey & Maple Ridge, BC 1G6DU5RK6T0113725 - Preston Chevrolet Buick GMC Cadillac.",
+      "vin": "1G6DU5RK6T0113725",
+      "url": "https://willyml1979-dotcom.github.io/preston-chevrolet-buick-gmc-cadillac-ltd-mirror/used/d44ebb438759.html",
       "year": 2026,
       "make": "Cadillac",
       "model": "CT5",
       "condition": "used",
-      "price": 66694.0,
+      "price": 62694.0,
       "price_currency": "CAD"
     },
     {
@@ -2568,6 +2539,28 @@
       "make": "GMC",
       "model": "Yukon XL",
       "condition": "new"
+    },
+    {
+      "name": "2026 Jeep Wrangler for sale near Surrey & Maple Ridge, BC 1C4PJXEN9TW210901 - Preston Chevrolet Buick GMC Cadillac.",
+      "vin": "1C4PJXEN9TW210901",
+      "url": "https://willyml1979-dotcom.github.io/preston-chevrolet-buick-gmc-cadillac-ltd-mirror/used/8af5b412e778.html",
+      "year": 2026,
+      "make": "Jeep",
+      "model": "Wrangler",
+      "condition": "used",
+      "price": 47694.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2026 Mazda CX-90 PHEV for sale near Surrey & Maple Ridge, BC JM3KKDHA7T1401784 - Preston Chevrolet Buick GMC Cadillac.",
+      "vin": "JM3KKDHA7T1401784",
+      "url": "https://willyml1979-dotcom.github.io/preston-chevrolet-buick-gmc-cadillac-ltd-mirror/used/515001c36fcd.html",
+      "year": 2026,
+      "make": "Mazda",
+      "model": "CX-90 PHEV",
+      "condition": "used",
+      "price": 60694.0,
+      "price_currency": "CAD"
     },
     {
       "name": "2026 Mercedes-Benz GLA for sale near Surrey & Maple Ridge, BC W1N4N4HBXTJ764865 - Preston Chevrolet Buick GMC Cadillac.",
